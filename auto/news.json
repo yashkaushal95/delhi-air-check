@@ -2,6 +2,13 @@
  "source": "GDELT",
  "news": [
   {
+   "title": "IIT Kanpur conducts 12 cloud seeding sorties over Delhi, light rainfall and improved AQI recorded across five stations",
+   "outlet": "news.webindia123.com",
+   "link": "https://news.webindia123.com/news/Articles/India/20261229/4538107.html",
+   "at": "2026-12-29T11:45:00.000Z",
+   "tag": "better"
+  },
+  {
    "title": "Delhi AQI drops to 165 after artificial rain experiment; how does cloud seeding work and can it clear toxic air?",
    "outlet": "moneycontrol.com",
    "link": "https://www.moneycontrol.com/science/delhi-s-aqi-drops-to-165-after-artificial-rain-experiment-how-does-cloud-seeding-work-and-can-it-clear-toxic-air-article-14113010.html",
@@ -100,5 +107,5 @@
    "tag": "worse"
   }
  ],
- "readAt": "2026-12-29T08:52:29.836Z"
+ "readAt": "2026-12-29T15:36:34.466Z"
 }
