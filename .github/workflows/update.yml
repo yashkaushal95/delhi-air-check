@@ -1,0 +1,64 @@
+name: Update
+
+# About once an hour: read the sources, save the readings here, open every page, and put the site up.
+# The program that does it is private. This repository holds what it writes, and the timer.
+on:
+  schedule:
+    - cron: "7,37 * * * *" # a safety net: GitHub starts timed jobs late, or not at all, so each run also books the next
+  workflow_dispatch:
+    inputs:
+      now: { description: "Even if the last reading is fresh, as after a new version", type: boolean, default: false }
+
+concurrency: { group: update, cancel-in-progress: false }
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions: { contents: write, packages: read, actions: write }
+    outputs: { go: "${{ steps.read.outputs.go }}" }
+    steps:
+      - uses: actions/checkout@v6
+        with: { ref: main }
+      - uses: actions/setup-node@v6
+        with: { node-version: 22, registry-url: "https://npm.pkg.github.com", scope: "@yashkaushal95" }
+      - run: |
+          npm install --silent --no-audit --no-fund --ignore-scripts --prefix "$RUNNER_TEMP/air" @yashkaushal95/delhi-air-check@latest
+          echo "JOB=$RUNNER_TEMP/air/node_modules/@yashkaushal95/delhi-air-check/job/update.mjs" >> "$GITHUB_ENV"
+        env: { NODE_AUTH_TOKEN: "${{ github.token }}" }
+      - run: which pdftotext || (sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils)
+      - id: read
+        run: node "$JOB" read ${{ inputs.now && '--now' || '' }}
+        env: # all optional
+          DATA_GOV_KEY: ${{ secrets.DATA_GOV_KEY }}
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT: ${{ secrets.TELEGRAM_CHAT }}
+      - name: Save the readings
+        if: always() && steps.read.outputs.go == 'yes'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add auto feeds
+          git diff --cached --quiet && echo "Nothing new." && exit 0
+          git commit -qm "Data read $(TZ=Asia/Kolkata date '+%d %b %Y, %H:%M') India time"
+          git pull -q --rebase -X theirs && git push -q # in a rebase, "theirs" is this run's newer data
+      - name: Open every page. A broken one keeps the site as it was
+        if: steps.read.outputs.go == 'yes'
+        run: node "$JOB" check
+      - uses: actions/upload-pages-artifact@v5
+        if: steps.read.outputs.go == 'yes'
+        with: { path: _site }
+      - name: Book the next one, whether or not this one worked
+        if: always() && steps.read.outputs.go != 'no'
+        run: gh workflow run next.yml --repo "$GITHUB_REPOSITORY" --ref main
+        env: { GH_TOKEN: "${{ github.token }}" }
+
+  publish:
+    needs: update
+    if: needs.update.outputs.go == 'yes'
+    runs-on: ubuntu-latest
+    permissions: { pages: write, id-token: write }
+    environment: { name: github-pages, url: "${{ steps.deploy.outputs.page_url }}" }
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v5

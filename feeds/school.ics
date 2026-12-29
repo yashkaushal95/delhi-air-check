@@ -1,0 +1,68 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Delhi Air Check//Curbs//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Delhi pollution curbs: School
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:c96331af6328af1a@delhi-air-check
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:1 piece of advice starts for a school
+DESCRIPTION:Starts:\n- CAQM has asked that sports competitions planned fo
+ r November and December be moved. (CAQM advisory)\n\nhttps://yashkaushal
+ 95.github.io/delhi-air-check/app/#rules/school/2026-11-01
+URL:https://yashkaushal95.github.io/delhi-air-check/app/#rules/school/202
+ 6-11-01
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cdaaf3fbfe26b95d@delhi-air-check
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20261106
+DTEND;VALUE=DATE:20261107
+SUMMARY:GRAP Stage III begins: 1 duty starts for a school
+DESCRIPTION:Starts:\n- Classes up to V run in hybrid mode in Delhi\, Guru
+ gram\, Faridabad\, Ghaziabad and Gautam Buddh Nagar. Parents choose whet
+ her to stay online. (GRAP\, Stage III\, 8)\nOrder: CAQM\, 2026-11-06. Se
+ cond source: Environment Ministry's reply to Parliament\, 21 December 20
+ 26\, https://www.pib.gov.in/PressReleasePage.aspx?PRID=2352365&reg=48&la
+ ng=2\n\nhttps://yashkaushal95.github.io/delhi-air-check/app/#rules/schoo
+ l/2026-11-06
+URL:https://yashkaushal95.github.io/delhi-air-check/app/#rules/school/202
+ 6-11-06
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2d13f42476e7732f@delhi-air-check
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261118
+SUMMARY:GRAP Stage III ends: 1 duty ends for a school
+DESCRIPTION:Ends:\n- Classes up to V run in hybrid mode in Delhi\, Gurugr
+ am\, Faridabad\, Ghaziabad and Gautam Buddh Nagar. Parents choose whethe
+ r to stay online. (GRAP\, Stage III\, 8)\nOrder: CAQM\, 2026-11-17. Seco
+ nd source: Press release\, 17 November 2026\, https://www.pib.gov.in/Pre
+ ssReleasePage.aspx?PRID=2337619&reg=48&lang=2\n\nhttps://yashkaushal95.g
+ ithub.io/delhi-air-check/app/#rules/school/2026-11-17
+URL:https://yashkaushal95.github.io/delhi-air-check/app/#rules/school/202
+ 6-11-17
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7f84472dd7ac9440@delhi-air-check
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:1 piece of advice ends for a school
+DESCRIPTION:Ends:\n- CAQM has asked that sports competitions planned for 
+ November and December be moved. (CAQM advisory)\n\nhttps://yashkaushal95
+ .github.io/delhi-air-check/app/#rules/school/2027-01-01
+URL:https://yashkaushal95.github.io/delhi-air-check/app/#rules/school/202
+ 7-01-01
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

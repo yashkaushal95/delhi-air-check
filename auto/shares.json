@@ -1,0 +1,1569 @@
+{
+ "source": "IITM Air Quality Early Warning System for Delhi",
+ "page": "https://ews.tropmet.res.in/dss/index.php",
+ "days": [
+  {
+   "date": "2026-12-24",
+   "by": {
+    "Delhi": 32.31,
+    "Haryana": 9.35,
+    "Uttar Pradesh": 37.31,
+    "Rajasthan": 1.85,
+    "Farm fires": 0.15,
+    "Elsewhere": 19.05
+   },
+   "items": [
+    {
+     "name": "Others",
+     "state": "Elsewhere",
+     "share": 19.05
+    },
+    {
+     "name": "Delhi Transport",
+     "state": "Delhi",
+     "share": 14.77
+    },
+    {
+     "name": "Gautam Buddha Nagar",
+     "state": "Uttar Pradesh",
+     "share": 14.32
+    },
+    {
+     "name": "Ghaziabad",
+     "state": "Uttar Pradesh",
+     "share": 11.29
+    },
+    {
+     "name": "Bulandshahr",
+     "state": "Uttar Pradesh",
+     "share": 8.64
+    },
+    {
+     "name": "Delhi & peripheral Industries",
+     "state": "Delhi",
+     "share": 6.78
+    },
+    {
+     "name": "Faridabad",
+     "state": "Haryana",
+     "share": 4.13
+    },
+    {
+     "name": "Delhi Residential",
+     "state": "Delhi",
+     "share": 3.93
+    },
+    {
+     "name": "Bagpat",
+     "state": "Uttar Pradesh",
+     "share": 2.4
+    },
+    {
+     "name": "Delhi Construction",
+     "state": "Delhi",
+     "share": 1.93
+    },
+    {
+     "name": "Gurgaon",
+     "state": "Haryana",
+     "share": 1.7
+    },
+    {
+     "name": "Delhi Waste burning",
+     "state": "Delhi",
+     "share": 1.46
+    },
+    {
+     "name": "Delhi Energy",
+     "state": "Delhi",
+     "share": 1.38
+    },
+    {
+     "name": "Jhajjar",
+     "state": "Haryana",
+     "share": 1.27
+    },
+    {
+     "name": "Delhi Road dust",
+     "state": "Delhi",
+     "share": 1.05
+    },
+    {
+     "name": "Alwar",
+     "state": "Rajasthan",
+     "share": 1.04
+    },
+    {
+     "name": "Delhi Other sectors",
+     "state": "Delhi",
+     "share": 1.01
+    },
+    {
+     "name": "Sonipat",
+     "state": "Haryana",
+     "share": 0.83
+    },
+    {
+     "name": "Bharatpur",
+     "state": "Rajasthan",
+     "share": 0.81
+    },
+    {
+     "name": "Meerut",
+     "state": "Uttar Pradesh",
+     "share": 0.6
+    },
+    {
+     "name": "Bhiwani",
+     "state": "Haryana",
+     "share": 0.48
+    },
+    {
+     "name": "Rewari",
+     "state": "Haryana",
+     "share": 0.32
+    },
+    {
+     "name": "Rohtak",
+     "state": "Haryana",
+     "share": 0.23
+    },
+    {
+     "name": "Mahendergarh",
+     "state": "Haryana",
+     "share": 0.17
+    },
+    {
+     "name": "Stubble Burning",
+     "state": "Farm fires",
+     "share": 0.15
+    },
+    {
+     "name": "Jind",
+     "state": "Haryana",
+     "share": 0.1
+    },
+    {
+     "name": "Panipat",
+     "state": "Haryana",
+     "share": 0.09
+    },
+    {
+     "name": "Muzaffarnagar",
+     "state": "Uttar Pradesh",
+     "share": 0.06
+    },
+    {
+     "name": "Karnal",
+     "state": "Haryana",
+     "share": 0.03
+    }
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "by": {
+    "Delhi": 30.98,
+    "Haryana": 10.3,
+    "Uttar Pradesh": 30.79,
+    "Rajasthan": 1.15,
+    "Farm fires": 0.36,
+    "Elsewhere": 26.44
+   },
+   "items": [
+    {
+     "name": "Others",
+     "state": "Elsewhere",
+     "share": 26.44
+    },
+    {
+     "name": "Delhi Transport",
+     "state": "Delhi",
+     "share": 14.46
+    },
+    {
+     "name": "Gautam Buddha Nagar",
+     "state": "Uttar Pradesh",
+     "share": 12.9
+    },
+    {
+     "name": "Ghaziabad",
+     "state": "Uttar Pradesh",
+     "share": 9.3
+    },
+    {
+     "name": "Bulandshahr",
+     "state": "Uttar Pradesh",
+     "share": 6.61
+    },
+    {
+     "name": "Delhi & peripheral Industries",
+     "state": "Delhi",
+     "share": 6.17
+    },
+    {
+     "name": "Faridabad",
+     "state": "Haryana",
+     "share": 6
+    },
+    {
+     "name": "Delhi Residential",
+     "state": "Delhi",
+     "share": 3.8
+    },
+    {
+     "name": "Gurgaon",
+     "state": "Haryana",
+     "share": 1.96
+    },
+    {
+     "name": "Delhi Construction",
+     "state": "Delhi",
+     "share": 1.83
+    },
+    {
+     "name": "Delhi Waste burning",
+     "state": "Delhi",
+     "share": 1.41
+    },
+    {
+     "name": "Bagpat",
+     "state": "Uttar Pradesh",
+     "share": 1.32
+    },
+    {
+     "name": "Delhi Energy",
+     "state": "Delhi",
+     "share": 1.29
+    },
+    {
+     "name": "Delhi Road dust",
+     "state": "Delhi",
+     "share": 1.03
+    },
+    {
+     "name": "Delhi Other sectors",
+     "state": "Delhi",
+     "share": 0.99
+    },
+    {
+     "name": "Jhajjar",
+     "state": "Haryana",
+     "share": 0.81
+    },
+    {
+     "name": "Alwar",
+     "state": "Rajasthan",
+     "share": 0.61
+    },
+    {
+     "name": "Bharatpur",
+     "state": "Rajasthan",
+     "share": 0.54
+    },
+    {
+     "name": "Meerut",
+     "state": "Uttar Pradesh",
+     "share": 0.52
+    },
+    {
+     "name": "Stubble Burning",
+     "state": "Farm fires",
+     "share": 0.36
+    },
+    {
+     "name": "Bhiwani",
+     "state": "Haryana",
+     "share": 0.35
+    },
+    {
+     "name": "Sonipat",
+     "state": "Haryana",
+     "share": 0.33
+    },
+    {
+     "name": "Rewari",
+     "state": "Haryana",
+     "share": 0.22
+    },
+    {
+     "name": "Rohtak",
+     "state": "Haryana",
+     "share": 0.19
+    },
+    {
+     "name": "Panipat",
+     "state": "Haryana",
+     "share": 0.15
+    },
+    {
+     "name": "Muzaffarnagar",
+     "state": "Uttar Pradesh",
+     "share": 0.14
+    },
+    {
+     "name": "Mahendergarh",
+     "state": "Haryana",
+     "share": 0.11
+    },
+    {
+     "name": "Jind",
+     "state": "Haryana",
+     "share": 0.11
+    },
+    {
+     "name": "Karnal",
+     "state": "Haryana",
+     "share": 0.07
+    }
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "by": {
+    "Delhi": 30.78,
+    "Haryana": 12.59,
+    "Uttar Pradesh": 20.27,
+    "Rajasthan": 0.52,
+    "Farm fires": 0.57,
+    "Elsewhere": 35.26
+   },
+   "items": [
+    {
+     "name": "Others",
+     "state": "Elsewhere",
+     "share": 35.26
+    },
+    {
+     "name": "Delhi Transport",
+     "state": "Delhi",
+     "share": 14.58
+    },
+    {
+     "name": "Gautam Buddha Nagar",
+     "state": "Uttar Pradesh",
+     "share": 11.77
+    },
+    {
+     "name": "Faridabad",
+     "state": "Haryana",
+     "share": 8.01
+    },
+    {
+     "name": "Delhi & peripheral Industries",
+     "state": "Delhi",
+     "share": 6.03
+    },
+    {
+     "name": "Bulandshahr",
+     "state": "Uttar Pradesh",
+     "share": 4.46
+    },
+    {
+     "name": "Delhi Residential",
+     "state": "Delhi",
+     "share": 3.79
+    },
+    {
+     "name": "Ghaziabad",
+     "state": "Uttar Pradesh",
+     "share": 3.53
+    },
+    {
+     "name": "Gurgaon",
+     "state": "Haryana",
+     "share": 2.49
+    },
+    {
+     "name": "Delhi Construction",
+     "state": "Delhi",
+     "share": 1.82
+    },
+    {
+     "name": "Delhi Waste burning",
+     "state": "Delhi",
+     "share": 1.37
+    },
+    {
+     "name": "Delhi Energy",
+     "state": "Delhi",
+     "share": 1.17
+    },
+    {
+     "name": "Delhi Road dust",
+     "state": "Delhi",
+     "share": 1.04
+    },
+    {
+     "name": "Jhajjar",
+     "state": "Haryana",
+     "share": 1.03
+    },
+    {
+     "name": "Delhi Other sectors",
+     "state": "Delhi",
+     "share": 0.98
+    },
+    {
+     "name": "Stubble Burning",
+     "state": "Farm fires",
+     "share": 0.57
+    },
+    {
+     "name": "Bagpat",
+     "state": "Uttar Pradesh",
+     "share": 0.31
+    },
+    {
+     "name": "Sonipat",
+     "state": "Haryana",
+     "share": 0.28
+    },
+    {
+     "name": "Bharatpur",
+     "state": "Rajasthan",
+     "share": 0.26
+    },
+    {
+     "name": "Alwar",
+     "state": "Rajasthan",
+     "share": 0.26
+    },
+    {
+     "name": "Bhiwani",
+     "state": "Haryana",
+     "share": 0.19
+    },
+    {
+     "name": "Rohtak",
+     "state": "Haryana",
+     "share": 0.15
+    },
+    {
+     "name": "Panipat",
+     "state": "Haryana",
+     "share": 0.14
+    },
+    {
+     "name": "Rewari",
+     "state": "Haryana",
+     "share": 0.11
+    },
+    {
+     "name": "Muzaffarnagar",
+     "state": "Uttar Pradesh",
+     "share": 0.1
+    },
+    {
+     "name": "Meerut",
+     "state": "Uttar Pradesh",
+     "share": 0.1
+    },
+    {
+     "name": "Karnal",
+     "state": "Haryana",
+     "share": 0.07
+    },
+    {
+     "name": "Jind",
+     "state": "Haryana",
+     "share": 0.07
+    },
+    {
+     "name": "Mahendergarh",
+     "state": "Haryana",
+     "share": 0.05
+    }
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "by": {
+    "Delhi": 31.11,
+    "Haryana": 18.41,
+    "Uttar Pradesh": 14.11,
+    "Rajasthan": 0.91,
+    "Farm fires": 0.44,
+    "Elsewhere": 35.01
+   },
+   "items": [
+    {
+     "name": "Others",
+     "state": "Elsewhere",
+     "share": 35.01
+    },
+    {
+     "name": "Delhi Transport",
+     "state": "Delhi",
+     "share": 14.79
+    },
+    {
+     "name": "Gautam Buddha Nagar",
+     "state": "Uttar Pradesh",
+     "share": 8.07
+    },
+    {
+     "name": "Faridabad",
+     "state": "Haryana",
+     "share": 7.06
+    },
+    {
+     "name": "Delhi & peripheral Industries",
+     "state": "Delhi",
+     "share": 6.33
+    },
+    {
+     "name": "Jhajjar",
+     "state": "Haryana",
+     "share": 4.78
+    },
+    {
+     "name": "Delhi Residential",
+     "state": "Delhi",
+     "share": 3.75
+    },
+    {
+     "name": "Gurgaon",
+     "state": "Haryana",
+     "share": 3.44
+    },
+    {
+     "name": "Bulandshahr",
+     "state": "Uttar Pradesh",
+     "share": 3.27
+    },
+    {
+     "name": "Ghaziabad",
+     "state": "Uttar Pradesh",
+     "share": 2.25
+    },
+    {
+     "name": "Delhi Construction",
+     "state": "Delhi",
+     "share": 1.87
+    },
+    {
+     "name": "Delhi Waste burning",
+     "state": "Delhi",
+     "share": 1.33
+    },
+    {
+     "name": "Sonipat",
+     "state": "Haryana",
+     "share": 1.1
+    },
+    {
+     "name": "Delhi Road dust",
+     "state": "Delhi",
+     "share": 1.05
+    },
+    {
+     "name": "Delhi Energy",
+     "state": "Delhi",
+     "share": 1.01
+    },
+    {
+     "name": "Delhi Other sectors",
+     "state": "Delhi",
+     "share": 0.98
+    },
+    {
+     "name": "Rewari",
+     "state": "Haryana",
+     "share": 0.59
+    },
+    {
+     "name": "Rohtak",
+     "state": "Haryana",
+     "share": 0.54
+    },
+    {
+     "name": "Bhiwani",
+     "state": "Haryana",
+     "share": 0.5
+    },
+    {
+     "name": "Alwar",
+     "state": "Rajasthan",
+     "share": 0.46
+    },
+    {
+     "name": "Bharatpur",
+     "state": "Rajasthan",
+     "share": 0.45
+    },
+    {
+     "name": "Stubble Burning",
+     "state": "Farm fires",
+     "share": 0.44
+    },
+    {
+     "name": "Bagpat",
+     "state": "Uttar Pradesh",
+     "share": 0.32
+    },
+    {
+     "name": "Panipat",
+     "state": "Haryana",
+     "share": 0.12
+    },
+    {
+     "name": "Jind",
+     "state": "Haryana",
+     "share": 0.12
+    },
+    {
+     "name": "Muzaffarnagar",
+     "state": "Uttar Pradesh",
+     "share": 0.11
+    },
+    {
+     "name": "Mahendergarh",
+     "state": "Haryana",
+     "share": 0.1
+    },
+    {
+     "name": "Meerut",
+     "state": "Uttar Pradesh",
+     "share": 0.09
+    },
+    {
+     "name": "Karnal",
+     "state": "Haryana",
+     "share": 0.06
+    }
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "by": {
+    "Delhi": 38.18,
+    "Haryana": 32.19,
+    "Uttar Pradesh": 12.58,
+    "Rajasthan": 0.77,
+    "Farm fires": 0.23,
+    "Elsewhere": 16.05
+   },
+   "items": [
+    {
+     "name": "Delhi Transport",
+     "state": "Delhi",
+     "share": 17.38
+    },
+    {
+     "name": "Others",
+     "state": "Elsewhere",
+     "share": 16.05
+    },
+    {
+     "name": "Sonipat",
+     "state": "Haryana",
+     "share": 9.67
+    },
+    {
+     "name": "Delhi & peripheral Industries",
+     "state": "Delhi",
+     "share": 8.68
+    },
+    {
+     "name": "Jhajjar",
+     "state": "Haryana",
+     "share": 8.43
+    },
+    {
+     "name": "Delhi Residential",
+     "state": "Delhi",
+     "share": 4.38
+    },
+    {
+     "name": "Panipat",
+     "state": "Haryana",
+     "share": 4.3
+    },
+    {
+     "name": "Bagpat",
+     "state": "Uttar Pradesh",
+     "share": 3.82
+    },
+    {
+     "name": "Ghaziabad",
+     "state": "Uttar Pradesh",
+     "share": 3.14
+    },
+    {
+     "name": "Rohtak",
+     "state": "Haryana",
+     "share": 3.13
+    },
+    {
+     "name": "Gautam Buddha Nagar",
+     "state": "Uttar Pradesh",
+     "share": 2.68
+    },
+    {
+     "name": "Delhi Construction",
+     "state": "Delhi",
+     "share": 2.45
+    },
+    {
+     "name": "Karnal",
+     "state": "Haryana",
+     "share": 1.69
+    },
+    {
+     "name": "Delhi Waste burning",
+     "state": "Delhi",
+     "share": 1.63
+    },
+    {
+     "name": "Bulandshahr",
+     "state": "Uttar Pradesh",
+     "share": 1.46
+    },
+    {
+     "name": "Gurgaon",
+     "state": "Haryana",
+     "share": 1.36
+    },
+    {
+     "name": "Jind",
+     "state": "Haryana",
+     "share": 1.33
+    },
+    {
+     "name": "Delhi Energy",
+     "state": "Delhi",
+     "share": 1.27
+    },
+    {
+     "name": "Delhi Road dust",
+     "state": "Delhi",
+     "share": 1.23
+    },
+    {
+     "name": "Faridabad",
+     "state": "Haryana",
+     "share": 1.19
+    },
+    {
+     "name": "Delhi Other sectors",
+     "state": "Delhi",
+     "share": 1.16
+    },
+    {
+     "name": "Muzaffarnagar",
+     "state": "Uttar Pradesh",
+     "share": 1.01
+    },
+    {
+     "name": "Bhiwani",
+     "state": "Haryana",
+     "share": 0.88
+    },
+    {
+     "name": "Meerut",
+     "state": "Uttar Pradesh",
+     "share": 0.47
+    },
+    {
+     "name": "Alwar",
+     "state": "Rajasthan",
+     "share": 0.4
+    },
+    {
+     "name": "Bharatpur",
+     "state": "Rajasthan",
+     "share": 0.37
+    },
+    {
+     "name": "Stubble Burning",
+     "state": "Farm fires",
+     "share": 0.23
+    },
+    {
+     "name": "Rewari",
+     "state": "Haryana",
+     "share": 0.14
+    },
+    {
+     "name": "Mahendergarh",
+     "state": "Haryana",
+     "share": 0.07
+    }
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "by": {
+    "Delhi": 32.37,
+    "Haryana": 33.24,
+    "Uttar Pradesh": 5.48,
+    "Rajasthan": 0.52,
+    "Farm fires": 0.3,
+    "Elsewhere": 28.09
+   },
+   "items": [
+    {
+     "name": "Others",
+     "state": "Elsewhere",
+     "share": 28.09
+    },
+    {
+     "name": "Delhi Transport",
+     "state": "Delhi",
+     "share": 14.38
+    },
+    {
+     "name": "Sonipat",
+     "state": "Haryana",
+     "share": 13.59
+    },
+    {
+     "name": "Delhi & peripheral Industries",
+     "state": "Delhi",
+     "share": 7.56
+    },
+    {
+     "name": "Jhajjar",
+     "state": "Haryana",
+     "share": 6.26
+    },
+    {
+     "name": "Panipat",
+     "state": "Haryana",
+     "share": 6.2
+    },
+    {
+     "name": "Delhi Residential",
+     "state": "Delhi",
+     "share": 3.72
+    },
+    {
+     "name": "Karnal",
+     "state": "Haryana",
+     "share": 2.86
+    },
+    {
+     "name": "Delhi Construction",
+     "state": "Delhi",
+     "share": 2.17
+    },
+    {
+     "name": "Bagpat",
+     "state": "Uttar Pradesh",
+     "share": 2.13
+    },
+    {
+     "name": "Rohtak",
+     "state": "Haryana",
+     "share": 1.77
+    },
+    {
+     "name": "Delhi Waste burning",
+     "state": "Delhi",
+     "share": 1.4
+    },
+    {
+     "name": "Ghaziabad",
+     "state": "Uttar Pradesh",
+     "share": 1.34
+    },
+    {
+     "name": "Jind",
+     "state": "Haryana",
+     "share": 1.16
+    },
+    {
+     "name": "Delhi Energy",
+     "state": "Delhi",
+     "share": 1.13
+    },
+    {
+     "name": "Delhi Road dust",
+     "state": "Delhi",
+     "share": 1.04
+    },
+    {
+     "name": "Delhi Other sectors",
+     "state": "Delhi",
+     "share": 0.97
+    },
+    {
+     "name": "Muzaffarnagar",
+     "state": "Uttar Pradesh",
+     "share": 0.93
+    },
+    {
+     "name": "Gurgaon",
+     "state": "Haryana",
+     "share": 0.64
+    },
+    {
+     "name": "Meerut",
+     "state": "Uttar Pradesh",
+     "share": 0.41
+    },
+    {
+     "name": "Bulandshahr",
+     "state": "Uttar Pradesh",
+     "share": 0.38
+    },
+    {
+     "name": "Bhiwani",
+     "state": "Haryana",
+     "share": 0.34
+    },
+    {
+     "name": "Alwar",
+     "state": "Rajasthan",
+     "share": 0.3
+    },
+    {
+     "name": "Stubble Burning",
+     "state": "Farm fires",
+     "share": 0.3
+    },
+    {
+     "name": "Gautam Buddha Nagar",
+     "state": "Uttar Pradesh",
+     "share": 0.29
+    },
+    {
+     "name": "Faridabad",
+     "state": "Haryana",
+     "share": 0.24
+    },
+    {
+     "name": "Bharatpur",
+     "state": "Rajasthan",
+     "share": 0.22
+    },
+    {
+     "name": "Rewari",
+     "state": "Haryana",
+     "share": 0.12
+    },
+    {
+     "name": "Mahendergarh",
+     "state": "Haryana",
+     "share": 0.06
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "by": {
+    "Delhi": 39.06,
+    "Haryana": 32.98,
+    "Uttar Pradesh": 2.12,
+    "Rajasthan": 0.28,
+    "Farm fires": 0.43,
+    "Elsewhere": 25.13
+   },
+   "items": [
+    {
+     "name": "Others",
+     "state": "Elsewhere",
+     "share": 25.13
+    },
+    {
+     "name": "Delhi Transport",
+     "state": "Delhi",
+     "share": 17.7
+    },
+    {
+     "name": "Sonipat",
+     "state": "Haryana",
+     "share": 14.73
+    },
+    {
+     "name": "Delhi & peripheral Industries",
+     "state": "Delhi",
+     "share": 8.87
+    },
+    {
+     "name": "Jhajjar",
+     "state": "Haryana",
+     "share": 8.05
+    },
+    {
+     "name": "Delhi Residential",
+     "state": "Delhi",
+     "share": 4.45
+    },
+    {
+     "name": "Panipat",
+     "state": "Haryana",
+     "share": 3.45
+    },
+    {
+     "name": "Delhi Construction",
+     "state": "Delhi",
+     "share": 2.62
+    },
+    {
+     "name": "Rohtak",
+     "state": "Haryana",
+     "share": 2.43
+    },
+    {
+     "name": "Jind",
+     "state": "Haryana",
+     "share": 2.39
+    },
+    {
+     "name": "Delhi Waste burning",
+     "state": "Delhi",
+     "share": 1.69
+    },
+    {
+     "name": "Delhi Road dust",
+     "state": "Delhi",
+     "share": 1.28
+    },
+    {
+     "name": "Delhi Energy",
+     "state": "Delhi",
+     "share": 1.27
+    },
+    {
+     "name": "Delhi Other sectors",
+     "state": "Delhi",
+     "share": 1.18
+    },
+    {
+     "name": "Bagpat",
+     "state": "Uttar Pradesh",
+     "share": 0.93
+    },
+    {
+     "name": "Karnal",
+     "state": "Haryana",
+     "share": 0.88
+    },
+    {
+     "name": "Gurgaon",
+     "state": "Haryana",
+     "share": 0.69
+    },
+    {
+     "name": "Ghaziabad",
+     "state": "Uttar Pradesh",
+     "share": 0.62
+    },
+    {
+     "name": "Stubble Burning",
+     "state": "Farm fires",
+     "share": 0.43
+    },
+    {
+     "name": "Muzaffarnagar",
+     "state": "Uttar Pradesh",
+     "share": 0.22
+    },
+    {
+     "name": "Alwar",
+     "state": "Rajasthan",
+     "share": 0.16
+    },
+    {
+     "name": "Bhiwani",
+     "state": "Haryana",
+     "share": 0.14
+    },
+    {
+     "name": "Meerut",
+     "state": "Uttar Pradesh",
+     "share": 0.12
+    },
+    {
+     "name": "Bulandshahr",
+     "state": "Uttar Pradesh",
+     "share": 0.12
+    },
+    {
+     "name": "Faridabad",
+     "state": "Haryana",
+     "share": 0.12
+    },
+    {
+     "name": "Bharatpur",
+     "state": "Rajasthan",
+     "share": 0.12
+    },
+    {
+     "name": "Gautam Buddha Nagar",
+     "state": "Uttar Pradesh",
+     "share": 0.11
+    },
+    {
+     "name": "Rewari",
+     "state": "Haryana",
+     "share": 0.07
+    },
+    {
+     "name": "Mahendergarh",
+     "state": "Haryana",
+     "share": 0.03
+    }
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "by": {
+    "Delhi": 35.94,
+    "Haryana": 30.67,
+    "Uttar Pradesh": 0.71,
+    "Rajasthan": 0.09,
+    "Farm fires": 0.42,
+    "Elsewhere": 32.19
+   },
+   "items": [
+    {
+     "name": "Others",
+     "state": "Elsewhere",
+     "share": 32.19
+    },
+    {
+     "name": "Delhi Transport",
+     "state": "Delhi",
+     "share": 16.51
+    },
+    {
+     "name": "Jhajjar",
+     "state": "Haryana",
+     "share": 14.3
+    },
+    {
+     "name": "Delhi & peripheral Industries",
+     "state": "Delhi",
+     "share": 8.34
+    },
+    {
+     "name": "Rohtak",
+     "state": "Haryana",
+     "share": 5.49
+    },
+    {
+     "name": "Sonipat",
+     "state": "Haryana",
+     "share": 5.25
+    },
+    {
+     "name": "Delhi Residential",
+     "state": "Delhi",
+     "share": 4.06
+    },
+    {
+     "name": "Jind",
+     "state": "Haryana",
+     "share": 2.37
+    },
+    {
+     "name": "Delhi Construction",
+     "state": "Delhi",
+     "share": 2.33
+    },
+    {
+     "name": "Bhiwani",
+     "state": "Haryana",
+     "share": 1.64
+    },
+    {
+     "name": "Delhi Waste burning",
+     "state": "Delhi",
+     "share": 1.47
+    },
+    {
+     "name": "Gurgaon",
+     "state": "Haryana",
+     "share": 1.38
+    },
+    {
+     "name": "Delhi Road dust",
+     "state": "Delhi",
+     "share": 1.2
+    },
+    {
+     "name": "Delhi Other sectors",
+     "state": "Delhi",
+     "share": 1.07
+    },
+    {
+     "name": "Delhi Energy",
+     "state": "Delhi",
+     "share": 0.96
+    },
+    {
+     "name": "Stubble Burning",
+     "state": "Farm fires",
+     "share": 0.42
+    },
+    {
+     "name": "Bagpat",
+     "state": "Uttar Pradesh",
+     "share": 0.4
+    },
+    {
+     "name": "Ghaziabad",
+     "state": "Uttar Pradesh",
+     "share": 0.12
+    },
+    {
+     "name": "Panipat",
+     "state": "Haryana",
+     "share": 0.12
+    },
+    {
+     "name": "Muzaffarnagar",
+     "state": "Uttar Pradesh",
+     "share": 0.07
+    },
+    {
+     "name": "Karnal",
+     "state": "Haryana",
+     "share": 0.05
+    },
+    {
+     "name": "Alwar",
+     "state": "Rajasthan",
+     "share": 0.05
+    },
+    {
+     "name": "Meerut",
+     "state": "Uttar Pradesh",
+     "share": 0.04
+    },
+    {
+     "name": "Bulandshahr",
+     "state": "Uttar Pradesh",
+     "share": 0.04
+    },
+    {
+     "name": "Gautam Buddha Nagar",
+     "state": "Uttar Pradesh",
+     "share": 0.04
+    },
+    {
+     "name": "Faridabad",
+     "state": "Haryana",
+     "share": 0.04
+    },
+    {
+     "name": "Bharatpur",
+     "state": "Rajasthan",
+     "share": 0.04
+    },
+    {
+     "name": "Rewari",
+     "state": "Haryana",
+     "share": 0.02
+    },
+    {
+     "name": "Mahendergarh",
+     "state": "Haryana",
+     "share": 0.01
+    }
+   ]
+  }
+ ],
+ "stubble": [
+  [
+   "2026-10-03",
+   0
+  ],
+  [
+   "2026-10-04",
+   0.03
+  ],
+  [
+   "2026-10-06",
+   0.32
+  ],
+  [
+   "2026-10-07",
+   0.11
+  ],
+  [
+   "2026-10-08",
+   0.16
+  ],
+  [
+   "2026-10-09",
+   0.08
+  ],
+  [
+   "2026-10-10",
+   0.19
+  ],
+  [
+   "2026-10-11",
+   0.37
+  ],
+  [
+   "2026-10-12",
+   0.29
+  ],
+  [
+   "2026-10-13",
+   0.61
+  ],
+  [
+   "2026-10-14",
+   0.94
+  ],
+  [
+   "2026-10-15",
+   0.65
+  ],
+  [
+   "2026-10-16",
+   0.52
+  ],
+  [
+   "2026-10-17",
+   0.42
+  ],
+  [
+   "2026-10-18",
+   0.21
+  ],
+  [
+   "2026-10-19",
+   0.66
+  ],
+  [
+   "2026-10-20",
+   4.05
+  ],
+  [
+   "2026-10-21",
+   3.9
+  ],
+  [
+   "2026-10-22",
+   4.15
+  ],
+  [
+   "2026-10-23",
+   5.16
+  ],
+  [
+   "2026-10-24",
+   4.1
+  ],
+  [
+   "2026-10-25",
+   5.21
+  ],
+  [
+   "2026-10-26",
+   4.68
+  ],
+  [
+   "2026-10-27",
+   1.56
+  ],
+  [
+   "2026-10-28",
+   0.98
+  ],
+  [
+   "2026-10-29",
+   0.98
+  ],
+  [
+   "2026-10-30",
+   1.75
+  ],
+  [
+   "2026-10-31",
+   5.34
+  ],
+  [
+   "2026-11-01",
+   11.51
+  ],
+  [
+   "2026-11-02",
+   8.58
+  ],
+  [
+   "2026-11-03",
+   8.21
+  ],
+  [
+   "2026-11-04",
+   16.28
+  ],
+  [
+   "2026-11-05",
+   14.21
+  ],
+  [
+   "2026-11-06",
+   7.91
+  ],
+  [
+   "2026-11-07",
+   7.61
+  ],
+  [
+   "2026-11-08",
+   5.05
+  ],
+  [
+   "2026-11-09",
+   7.55
+  ],
+  [
+   "2026-11-10",
+   5.13
+  ],
+  [
+   "2026-11-11",
+   9.19
+  ],
+  [
+   "2026-11-23",
+   0.78
+  ],
+  [
+   "2026-11-24",
+   2.25
+  ],
+  [
+   "2026-11-25",
+   1.69
+  ],
+  [
+   "2026-11-26",
+   1.49
+  ],
+  [
+   "2026-11-27",
+   0.42
+  ],
+  [
+   "2026-11-28",
+   0.57
+  ],
+  [
+   "2026-11-29",
+   0.58
+  ],
+  [
+   "2026-11-30",
+   0.6
+  ],
+  [
+   "2026-12-01",
+   0.58
+  ],
+  [
+   "2026-12-02",
+   0.53
+  ],
+  [
+   "2026-12-03",
+   0.4
+  ],
+  [
+   "2026-12-04",
+   0.4
+  ],
+  [
+   "2026-12-05",
+   0.59
+  ],
+  [
+   "2026-12-06",
+   0.58
+  ],
+  [
+   "2026-12-07",
+   0.59
+  ],
+  [
+   "2026-12-08",
+   0.33
+  ],
+  [
+   "2026-12-09",
+   0.33
+  ],
+  [
+   "2026-12-10",
+   0.24
+  ],
+  [
+   "2026-12-11",
+   0.24
+  ],
+  [
+   "2026-12-12",
+   0.36
+  ],
+  [
+   "2026-12-13",
+   0.22
+  ],
+  [
+   "2026-12-14",
+   0.28
+  ],
+  [
+   "2026-12-15",
+   0.19
+  ],
+  [
+   "2026-12-17",
+   0.2
+  ],
+  [
+   "2026-12-18",
+   0.15
+  ],
+  [
+   "2026-12-19",
+   0.16
+  ],
+  [
+   "2026-12-20",
+   0.16
+  ],
+  [
+   "2026-12-21",
+   0.1
+  ],
+  [
+   "2026-12-22",
+   0.11
+  ],
+  [
+   "2026-12-23",
+   0.1
+  ],
+  [
+   "2026-12-24",
+   0.15
+  ],
+  [
+   "2026-12-25",
+   0.36
+  ],
+  [
+   "2026-12-26",
+   0.57
+  ],
+  [
+   "2026-12-27",
+   0.44
+  ],
+  [
+   "2026-12-28",
+   0.23
+  ]
+ ],
+ "readAt": "2026-12-29T08:52:29.836Z"
+}

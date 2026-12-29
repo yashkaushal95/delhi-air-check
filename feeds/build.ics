@@ -1,0 +1,174 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Delhi Air Check//Curbs//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Delhi pollution curbs: Building site
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:f8dc1fbc4947766a@delhi-air-check
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20261021
+DTEND;VALUE=DATE:20261022
+SUMMARY:GRAP Stage I begins: 2 duties start for a building site
+DESCRIPTION:Starts:\n- Plots of 500 sq m or more must be registered on th
+ e dust portal\, or work stops. (GRAP\, Stage I\, 2)\n- Cover stored mate
+ rial and vehicles\, and run anti-smog guns and sprinklers as required. (
+ GRAP\, Stage I\, 1)\nOrder: CAQM\, 2026-10-21. Second source: Environmen
+ t Ministry's reply to Parliament\, 21 December 2026\, https://www.pib.go
+ v.in/PressReleasePage.aspx?PRID=2352365&reg=48&lang=2\n\nhttps://yashkau
+ shal95.github.io/delhi-air-check/app/#rules/build/2026-10-21
+URL:https://yashkaushal95.github.io/delhi-air-check/app/#rules/build/2026
+ -10-21
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:063e17b5c8983059@delhi-air-check
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:1 ban starts for a building site
+DESCRIPTION:Starts:\n- No demolition or outdoor civil construction. Not c
+ overed: Essential public infrastructure. Finishing\, plumbing and electr
+ ical work within the site may go on\, except while the full ban runs. (D
+ elhi's winter notification)\n\nhttps://yashkaushal95.github.io/delhi-air
+ -check/app/#rules/build/2026-11-01
+URL:https://yashkaushal95.github.io/delhi-air-check/app/#rules/build/2026
+ -11-01
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:34c45ee9444a788b@delhi-air-check
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20261102
+DTEND;VALUE=DATE:20261103
+SUMMARY:GRAP Stage II begins: 1 piece of advice starts for a building sit
+ e
+DESCRIPTION:Starts:\n- Dust inspections at sites are stepped up. (GRAP\, 
+ Stage II\, 4)\nOrder: CAQM\, 2026-11-02. Second source: Environment Mini
+ stry's reply to Parliament\, 21 December 2026\, https://www.pib.gov.in/P
+ ressReleasePage.aspx?PRID=2352365&reg=48&lang=2\n\nhttps://yashkaushal95
+ .github.io/delhi-air-check/app/#rules/build/2026-11-02
+URL:https://yashkaushal95.github.io/delhi-air-check/app/#rules/build/2026
+ -11-02
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c2a3ebaf4e7e90f6@delhi-air-check
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20261106
+SUMMARY:1 ban starts for a building site
+DESCRIPTION:Starts:\n- No dust-raising demolition or outdoor construction
+  anywhere in NCR. Not covered: Rail\, metro\, airports\, inter-state bus
+  terminals\, hospitals and projects of national importance. (CAQM's 30 O
+ ctober order)\n\nhttps://yashkaushal95.github.io/delhi-air-check/app/#ru
+ les/build/2026-11-05
+URL:https://yashkaushal95.github.io/delhi-air-check/app/#rules/build/2026
+ -11-05
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:95ffaf004a0f5185@delhi-air-check
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20261106
+DTEND;VALUE=DATE:20261107
+SUMMARY:GRAP Stage III begins: 1 ban starts for a building site
+DESCRIPTION:Starts:\n- No digging\, piling\, demolition\, brickwork\, rea
+ dy-mix batching\, major welding\, painting\, tiling or road building. No
+ t covered: Rail\, metro\, airports\, defence\, hospitals\, sanitation an
+ d public works such as roads and power lines. Minor indoor repairs may g
+ o on. (GRAP\, Stage III\, 1)\nOrder: CAQM\, 2026-11-06. Second source: E
+ nvironment Ministry's reply to Parliament\, 21 December 2026\, https://w
+ ww.pib.gov.in/PressReleasePage.aspx?PRID=2352365&reg=48&lang=2\n\nhttps:
+ //yashkaushal95.github.io/delhi-air-check/app/#rules/build/2026-11-06
+URL:https://yashkaushal95.github.io/delhi-air-check/app/#rules/build/2026
+ -11-06
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:923daa4c2e37dc34@delhi-air-check
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261118
+SUMMARY:GRAP Stage III ends: 1 ban ends for a building site
+DESCRIPTION:Ends:\n- No digging\, piling\, demolition\, brickwork\, ready
+ -mix batching\, major welding\, painting\, tiling or road building. Not 
+ covered: Rail\, metro\, airports\, defence\, hospitals\, sanitation and 
+ public works such as roads and power lines. Minor indoor repairs may go 
+ on. (GRAP\, Stage III\, 1)\nOrder: CAQM\, 2026-11-17. Second source: Pre
+ ss release\, 17 November 2026\, https://www.pib.gov.in/PressReleasePage.
+ aspx?PRID=2337619&reg=48&lang=2\n\nhttps://yashkaushal95.github.io/delhi
+ -air-check/app/#rules/build/2026-11-17
+URL:https://yashkaushal95.github.io/delhi-air-check/app/#rules/build/2026
+ -11-17
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:81bd4290e24ebcc1@delhi-air-check
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261122
+SUMMARY:1 ban ends for a building site
+DESCRIPTION:Ends:\n- No dust-raising demolition or outdoor construction a
+ nywhere in NCR. Not covered: Rail\, metro\, airports\, inter-state bus t
+ erminals\, hospitals and projects of national importance. (CAQM's 30 Oct
+ ober order)\n\nhttps://yashkaushal95.github.io/delhi-air-check/app/#rule
+ s/build/2026-11-21
+URL:https://yashkaushal95.github.io/delhi-air-check/app/#rules/build/2026
+ -11-21
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9b08feb7feee3161@delhi-air-check
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:2 bans start for a building site
+DESCRIPTION:Starts:\n- All construction and demolition is banned. Not cov
+ ered: Urgent government projects that affect the public\, and emergencie
+ s. An official told reporters the ban includes indoor work. (Delhi's win
+ ter notification)\n- Vehicles carrying sand\, stone\, bricks\, cement\, 
+ ready-mix concrete or debris may not enter Delhi. Not covered: Projects 
+ of national importance\, essential utilities and emergency work. (Delhi'
+ s winter notification)\n\nhttps://yashkaushal95.github.io/delhi-air-chec
+ k/app/#rules/build/2026-12-10
+URL:https://yashkaushal95.github.io/delhi-air-check/app/#rules/build/2026
+ -12-10
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:78599abc72620c54@delhi-air-check
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:2 bans end for a building site
+DESCRIPTION:Ends:\n- All construction and demolition is banned. Not cover
+ ed: Urgent government projects that affect the public\, and emergencies.
+  An official told reporters the ban includes indoor work. (Delhi's winte
+ r notification)\n- Vehicles carrying sand\, stone\, bricks\, cement\, re
+ ady-mix concrete or debris may not enter Delhi. Not covered: Projects of
+  national importance\, essential utilities and emergency work. (Delhi's 
+ winter notification)\n\nhttps://yashkaushal95.github.io/delhi-air-check/
+ app/#rules/build/2027-01-21
+URL:https://yashkaushal95.github.io/delhi-air-check/app/#rules/build/2027
+ -01-21
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1a5240b9a569d740@delhi-air-check
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:1 ban ends for a building site
+DESCRIPTION:Ends:\n- No demolition or outdoor civil construction. Not cov
+ ered: Essential public infrastructure. Finishing\, plumbing and electric
+ al work within the site may go on\, except while the full ban runs. (Del
+ hi's winter notification)\n\nhttps://yashkaushal95.github.io/delhi-air-c
+ heck/app/#rules/build/2027-02-01
+URL:https://yashkaushal95.github.io/delhi-air-check/app/#rules/build/2027
+ -02-01
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

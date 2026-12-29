@@ -1,0 +1,104 @@
+{
+ "source": "GDELT",
+ "news": [
+  {
+   "title": "Delhi AQI drops to 165 after artificial rain experiment; how does cloud seeding work and can it clear toxic air?",
+   "outlet": "moneycontrol.com",
+   "link": "https://www.moneycontrol.com/science/delhi-s-aqi-drops-to-165-after-artificial-rain-experiment-how-does-cloud-seeding-work-and-can-it-clear-toxic-air-article-14113010.html",
+   "at": "2026-12-29T08:15:00.000Z",
+   "tag": "better"
+  },
+  {
+   "title": "Delhi wakes up to chilly morning at 9. 2°C; AQI moderate",
+   "outlet": "thehindu.com",
+   "link": "https://www.thehindu.com/news/cities/Delhi/delhi-wakes-up-to-chilly-morning-at-92c-aqi-moderate/article71867548.ece",
+   "at": "2026-12-29T06:15:00.000Z",
+   "tag": "other"
+  },
+  {
+   "title": "Delhi temperatures set to fall, fog likely to persist; AQI remains moderate",
+   "outlet": "prokerala.com",
+   "link": "https://www.prokerala.com/news/articles/a1854732.html",
+   "at": "2026-12-29T04:15:00.000Z",
+   "tag": "other"
+  },
+  {
+   "title": "Rain in Delhi due to cloud-seeding, AQI dropped due to exercise: Officials",
+   "outlet": "thehindubusinessline.com",
+   "link": "https://www.thehindubusinessline.com/news/national/rain-in-delhi-due-to-cloud-seeding-aqi-dropped-due-to-exercise-officials/article71867345.ece",
+   "at": "2026-12-29T04:00:00.000Z",
+   "tag": "other"
+  },
+  {
+   "title": "Overnight rain in Delhi due to cloud-seeding, AQI dropped due to exercise: Officials",
+   "outlet": "thehindu.com",
+   "link": "https://www.thehindu.com/news/cities/Delhi/overnight-rain-in-delhi-due-to-cloud-seeding-aqi-dropped-due-to-exercise-officials/article71866477.ece",
+   "at": "2026-12-28T20:30:00.000Z",
+   "tag": "other"
+  },
+  {
+   "title": "Delhi cloud-seeding operation deploys 22 flares; report says decline in AQI at 5 monitored stations",
+   "outlet": "cambodiantimes.com",
+   "link": "http://www.cambodiantimes.com/news/279530324/delhi-cloud-seeding-operation-deploys-22-flares-report-says-decline-in-aqi-at-5-monitored-stations",
+   "at": "2026-12-28T19:15:00.000Z",
+   "tag": "measure"
+  },
+  {
+   "title": "Rs 406 crore utilised by Delhi-NCR cities to fight air pollution from 2023 to 2026: Kirti Vardhan Singh",
+   "outlet": "prokerala.com",
+   "link": "https://www.prokerala.com/news/articles/a1854672.html",
+   "at": "2026-12-28T17:00:00.000Z",
+   "tag": "measure"
+  },
+  {
+   "title": "Delhi wakes up to light rain; AQI 326 remains very poor",
+   "outlet": "newindianexpress.com",
+   "link": "https://www.newindianexpress.com/cities/delhi/2026/Dec/28/delhi-wakes-up-to-light-rain-aqi-326-remains-very-poor",
+   "at": "2026-12-28T06:45:00.000Z",
+   "tag": "worse"
+  },
+  {
+   "title": "Parts of Delhi receive rain, air quality remains very poor at AQI 333",
+   "outlet": "business-standard.com",
+   "link": "https://www.business-standard.com/india-news/delhi-sees-rain-but-air-remains-very-poor-aqi-at-333-pm2-5-persists-126122800080_1.html",
+   "at": "2026-12-28T03:30:00.000Z",
+   "tag": "worse"
+  },
+  {
+   "title": "Delhi AQI at 312, fog cuts visibility at IGI Airport to 400-500 metres; IMD issues red alert for 6 UP districts",
+   "outlet": "moneycontrol.com",
+   "link": "https://www.moneycontrol.com/news/india/delhi-aqi-at-312-fog-cuts-visibility-at-igi-airport-to-400-500-metres-imd-issues-red-alert-for-6-up-districts-14111778.html",
+   "at": "2026-12-27T04:00:00.000Z",
+   "tag": "other"
+  },
+  {
+   "title": "Delhi wakes up to thick smog as AQI stands at 312 in very poor category",
+   "outlet": "business-standard.com",
+   "link": "https://www.business-standard.com/india-news/india-news-delhi-aqi-today-312-very-poor-air-quality-smog-ncr-pollution-126122700065_1.html",
+   "at": "2026-12-27T03:30:00.000Z",
+   "tag": "worse"
+  },
+  {
+   "title": "Delhi wakes up to 15. 4C as several areas continue to record very poor air quality",
+   "outlet": "indiagazette.com",
+   "link": "http://www.indiagazette.com/news/279525495/delhi-wakes-up-to-154c-as-several-areas-continue-to-record-very-poor-air-quality",
+   "at": "2026-12-26T06:30:00.000Z",
+   "tag": "worse"
+  },
+  {
+   "title": "Delhi CM Rekha Gupta Unveils 5S Plan, Sets Three-Year Roadmap For Pollution, Traffic And Healthcare",
+   "outlet": "oneindia.com",
+   "link": "https://www.oneindia.com/spotlight/delhi-cm-rekha-gupta-unveils-5s-plan-sets-three-year-roadmap-for-pollution-traffic-and-healthcare-8299155.html",
+   "at": "2026-12-24T16:00:00.000Z",
+   "tag": "measure"
+  },
+  {
+   "title": "Delhi wakes up to dense fog, winter chill as AQI slips into very poor zone",
+   "outlet": "moneycontrol.com",
+   "link": "https://www.moneycontrol.com/city/delhi-wakes-up-to-dense-fog-winter-chill-as-aqi-slips-into-very-poor-zone-article-14108873.html",
+   "at": "2026-12-22T04:00:00.000Z",
+   "tag": "worse"
+  }
+ ],
+ "readAt": "2026-12-29T08:52:29.836Z"
+}

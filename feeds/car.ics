@@ -1,0 +1,104 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Delhi Air Check//Curbs//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Delhi pollution curbs: Car owner
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:6d9dc949f9a09bfd@delhi-air-check
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20261021
+DTEND;VALUE=DATE:20261022
+SUMMARY:GRAP Stage I begins: 1 duty starts for a car owner
+DESCRIPTION:Starts:\n- Visibly polluting vehicles can be impounded or giv
+ en the highest fine\, and bans on over-age vehicles are enforced. (GRAP\
+ , Stage I\, 9 and 11)\nOrder: CAQM\, 2026-10-21. Second source: Environm
+ ent Ministry's reply to Parliament\, 21 December 2026\, https://www.pib.
+ gov.in/PressReleasePage.aspx?PRID=2352365&reg=48&lang=2\n\nhttps://yashk
+ aushal95.github.io/delhi-air-check/app/#rules/car/2026-10-21
+URL:https://yashkaushal95.github.io/delhi-air-check/app/#rules/car/2026-1
+ 0-21
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cf3538f83b57be40@delhi-air-check
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:1 ban and 1 piece of advice start for a car owner
+DESCRIPTION:Starts:\n- Vehicles registered outside Delhi must be BS-VI\, 
+ CNG or electric to be used in Delhi. Not covered: Emergency vehicles and
+  any type the Environment Department exempts. (Delhi's winter notificati
+ on)\n- Parking costs double at authorised sites. Not covered: Delhi Metr
+ o car parks. (Delhi's winter notification)\n\nhttps://yashkaushal95.gith
+ ub.io/delhi-air-check/app/#rules/car/2026-11-01
+URL:https://yashkaushal95.github.io/delhi-air-check/app/#rules/car/2026-1
+ 1-01
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8feab97fc1170aea@delhi-air-check
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20261106
+DTEND;VALUE=DATE:20261107
+SUMMARY:GRAP Stage III begins: 1 ban starts for a car owner
+DESCRIPTION:Starts:\n- Strict restrictions on running BS-III petrol cars\
+ , and diesel cars of BS-IV or older\, in Delhi\, Gurugram\, Faridabad\, 
+ Sonipat\, Ghaziabad and Gautam Buddh Nagar. Not covered: Adapted vehicle
+ s used by people with disabilities. (GRAP\, Stage III\, 4)\nOrder: CAQM\
+ , 2026-11-06. Second source: Environment Ministry's reply to Parliament\
+ , 21 December 2026\, https://www.pib.gov.in/PressReleasePage.aspx?PRID=2
+ 352365&reg=48&lang=2\n\nhttps://yashkaushal95.github.io/delhi-air-check/
+ app/#rules/car/2026-11-06
+URL:https://yashkaushal95.github.io/delhi-air-check/app/#rules/car/2026-1
+ 1-06
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:550b706423647b79@delhi-air-check
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261118
+SUMMARY:GRAP Stage III ends: 1 ban ends for a car owner
+DESCRIPTION:Ends:\n- Strict restrictions on running BS-III petrol cars\, 
+ and diesel cars of BS-IV or older\, in Delhi\, Gurugram\, Faridabad\, So
+ nipat\, Ghaziabad and Gautam Buddh Nagar. Not covered: Adapted vehicles 
+ used by people with disabilities. (GRAP\, Stage III\, 4)\nOrder: CAQM\, 
+ 2026-11-17. Second source: Press release\, 17 November 2026\, https://ww
+ w.pib.gov.in/PressReleasePage.aspx?PRID=2337619&reg=48&lang=2\n\nhttps:/
+ /yashkaushal95.github.io/delhi-air-check/app/#rules/car/2026-11-17
+URL:https://yashkaushal95.github.io/delhi-air-check/app/#rules/car/2026-1
+ 1-17
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e25c56872d56cf37@delhi-air-check
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:1 ban ends for a car owner
+DESCRIPTION:Ends:\n- Vehicles registered outside Delhi must be BS-VI\, CN
+ G or electric to be used in Delhi. Not covered: Emergency vehicles and a
+ ny type the Environment Department exempts. (Delhi's winter notification
+ )\n\nhttps://yashkaushal95.github.io/delhi-air-check/app/#rules/car/2027
+ -02-01
+URL:https://yashkaushal95.github.io/delhi-air-check/app/#rules/car/2027-0
+ 2-01
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:71cdba2c0d617eba@delhi-air-check
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:1 piece of advice ends for a car owner
+DESCRIPTION:Ends:\n- Parking costs double at authorised sites. Not covere
+ d: Delhi Metro car parks. (Delhi's winter notification)\n\nhttps://yashk
+ aushal95.github.io/delhi-air-check/app/#rules/car/2027-03-01
+URL:https://yashkaushal95.github.io/delhi-air-check/app/#rules/car/2027-0
+ 3-01
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

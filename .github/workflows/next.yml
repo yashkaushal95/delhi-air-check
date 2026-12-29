@@ -1,0 +1,16 @@
+name: Next reading
+
+# Waits, then starts Update again. The wait is a timer on the environment called pause (Settings, Environments), so no machine
+# runs in the meantime. Without that timer Update finds its last reading fresh, does nothing and books nothing, so this stops by itself.
+on: workflow_dispatch
+
+concurrency: { group: next, cancel-in-progress: true } # one at a time, however many runs book it
+
+jobs:
+  next:
+    runs-on: ubuntu-latest
+    environment: pause
+    permissions: { actions: write }
+    steps:
+      - run: gh workflow run update.yml --repo "$GITHUB_REPOSITORY" --ref main
+        env: { GH_TOKEN: "${{ github.token }}" }

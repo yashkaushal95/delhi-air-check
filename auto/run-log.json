@@ -1,0 +1,390 @@
+{
+ "sources": {
+  "cpcb-bulletin": {
+   "id": "cpcb-bulletin",
+   "name": "Daily AQI bulletin",
+   "agency": "Central Pollution Control Board (CPCB)",
+   "page": "https://cpcb.gov.in/",
+   "file": "official.json",
+   "lastTry": "2026-12-29T08:52:29.836Z",
+   "lastGood": "2026-12-29T08:52:29.836Z",
+   "ok": true,
+   "read": 0,
+   "notes": [],
+   "failures": 0
+  },
+  "iitm-stations": {
+   "id": "iitm-stations",
+   "name": "Station readings and source shares",
+   "agency": "Indian Institute of Tropical Meteorology (IITM), Ministry of Earth Sciences",
+   "page": "https://ews.tropmet.res.in/",
+   "file": "stations.json",
+   "lastTry": "2026-12-29T08:52:29.836Z",
+   "lastGood": "2026-12-29T08:52:29.836Z",
+   "ok": true,
+   "read": 59,
+   "notes": [],
+   "failures": 0
+  },
+  "caqm-orders": {
+   "id": "caqm-orders",
+   "name": "GRAP orders",
+   "agency": "Commission for Air Quality Management (CAQM)",
+   "page": "https://caqm.nic.in/landingpage/pages/grap/grap-orders",
+   "file": "orders.json",
+   "lastTry": "2026-12-29T08:52:29.836Z",
+   "lastGood": "2026-12-29T08:52:29.836Z",
+   "ok": true,
+   "read": 10,
+   "notes": [],
+   "failures": 0
+  },
+  "weather": {
+   "id": "weather",
+   "name": "Weather and modelled PM2.5",
+   "agency": "Open-Meteo, with the CAMS model for PM2.5",
+   "page": "https://open-meteo.com/",
+   "file": "weather.json",
+   "lastTry": "2026-12-29T08:52:29.836Z",
+   "lastGood": "2026-12-29T08:52:29.836Z",
+   "ok": true,
+   "read": 89,
+   "notes": [],
+   "failures": 0
+  },
+  "news": {
+   "id": "news",
+   "name": "Headlines",
+   "agency": "GDELT, an open index of world news",
+   "page": "https://www.gdeltproject.org/",
+   "file": "news.json",
+   "lastTry": "2026-12-29T08:52:29.836Z",
+   "lastGood": "2026-12-29T08:52:29.836Z",
+   "ok": true,
+   "read": 17,
+   "notes": [
+    "17 of 47 headlines on topic"
+   ],
+   "failures": 0
+  },
+  "iitm-forecast": {
+   "id": "iitm-forecast",
+   "name": "Ten-day forecast",
+   "agency": "Indian Institute of Tropical Meteorology (IITM), Ministry of Earth Sciences",
+   "page": "https://ews.tropmet.res.in/10_days_forecast.php",
+   "file": "forecast.json",
+   "lastTry": "2026-12-29T08:52:29.836Z",
+   "lastGood": "2026-12-29T08:52:29.836Z",
+   "ok": true,
+   "read": 241,
+   "notes": [],
+   "failures": 0
+  },
+  "iitm-fires": {
+   "id": "iitm-fires",
+   "name": "Farm fires seen by satellite",
+   "agency": "Indian Institute of Tropical Meteorology (IITM), Ministry of Earth Sciences",
+   "page": "https://ews.tropmet.res.in/ob_fire_count.php",
+   "file": "fires.json",
+   "lastTry": "2026-12-29T08:52:29.836Z",
+   "lastGood": "2026-12-29T08:52:29.836Z",
+   "ok": true,
+   "read": 15,
+   "notes": [],
+   "failures": 0
+  },
+  "iitm-shares": {
+   "id": "iitm-shares",
+   "name": "Where each day's PM2.5 comes from",
+   "agency": "Indian Institute of Tropical Meteorology (IITM), Ministry of Earth Sciences",
+   "page": "https://ews.tropmet.res.in/dss/index.php",
+   "file": "shares.json",
+   "lastTry": "2026-12-29T08:52:29.836Z",
+   "lastGood": "2026-12-29T08:52:29.836Z",
+   "ok": true,
+   "read": 4,
+   "notes": [],
+   "failures": 0
+  },
+  "airshed": {
+   "id": "airshed",
+   "name": "Wind and fine dust over north India",
+   "agency": "Open-Meteo, with the CAMS model for PM2.5; fires from NASA FIRMS",
+   "page": "https://open-meteo.com/",
+   "file": "airshed.json",
+   "lastTry": "2026-12-29T08:52:29.836Z",
+   "lastGood": "2026-12-29T08:52:29.836Z",
+   "ok": true,
+   "read": 48,
+   "notes": [],
+   "failures": 0
+  },
+  "open-stations": {
+   "id": "open-stations",
+   "name": "Open station feed",
+   "agency": "Central Pollution Control Board (CPCB)",
+   "page": "https://www.data.gov.in/resource/real-time-air-quality-index-various-locations",
+   "file": "open-stations.json",
+   "lastTry": "2026-12-29T08:52:29.836Z",
+   "lastGood": "2026-12-29T08:52:29.836Z",
+   "ok": true,
+   "read": 58,
+   "notes": [],
+   "failures": 0
+  },
+  "embassy": {
+   "id": "embassy",
+   "name": "US Embassy monitor, New Delhi",
+   "agency": "US Department of State and US Environmental Protection Agency (AirNow)",
+   "page": "https://www.airnow.gov/international/us-embassies-and-consulates/",
+   "file": "embassy.json",
+   "lastTry": "2026-12-29T08:52:29.836Z",
+   "lastGood": "2026-12-29T08:52:29.836Z",
+   "ok": true,
+   "read": 11,
+   "notes": [],
+   "failures": 0
+  },
+  "check": {
+   "id": "check",
+   "name": "Station archive",
+   "agency": "OpenAQ, from CPCB's feed and the US Embassy's",
+   "page": "https://registry.opendata.aws/openaq/",
+   "file": "check.json",
+   "lastTry": "2026-12-29T08:52:29.836Z",
+   "lastGood": "2026-12-29T08:52:29.836Z",
+   "ok": true,
+   "read": 256,
+   "notes": [
+    "326 days, to 2026-12-23"
+   ],
+   "failures": 0
+  }
+ },
+ "runs": [
+  {
+   "at": "2026-12-29T08:52:29.836Z",
+   "ok": 12,
+   "failed": []
+  },
+  {
+   "at": "2026-12-28T23:33:05.980Z",
+   "ok": 11,
+   "failed": [
+    "news"
+   ]
+  },
+  {
+   "at": "2026-12-28T08:54:08.101Z",
+   "ok": 11,
+   "failed": [
+    "news"
+   ]
+  },
+  {
+   "at": "2026-12-27T14:53:20.887Z",
+   "ok": 12,
+   "failed": []
+  },
+  {
+   "at": "2026-12-27T07:50:40.271Z",
+   "ok": 12,
+   "failed": []
+  },
+  {
+   "at": "2026-12-26T14:29:26.073Z",
+   "ok": 11,
+   "failed": [
+    "news"
+   ]
+  },
+  {
+   "at": "2026-12-26T07:51:02.650Z",
+   "ok": 10,
+   "failed": []
+  },
+  {
+   "at": "2026-12-26T04:48:33.880Z",
+   "ok": 8,
+   "failed": []
+  },
+  {
+   "at": "2026-12-26T04:46:30.753Z",
+   "ok": 12,
+   "failed": []
+  },
+  {
+   "at": "2026-12-26T04:40:11.221Z",
+   "ok": 11,
+   "failed": [
+    "news"
+   ]
+  },
+  {
+   "at": "2026-12-25T18:24:49.283Z",
+   "ok": 11,
+   "failed": [
+    "news"
+   ]
+  },
+  {
+   "at": "2026-12-25T18:17:46.434Z",
+   "ok": 11,
+   "failed": [
+    "news"
+   ]
+  },
+  {
+   "at": "2026-12-25T18:08:59.265Z",
+   "ok": 11,
+   "failed": [
+    "news"
+   ]
+  },
+  {
+   "at": "2026-12-25T18:03:32.262Z",
+   "ok": 12,
+   "failed": []
+  },
+  {
+   "at": "2026-12-25T15:17:29.149Z",
+   "ok": 11,
+   "failed": [
+    "news"
+   ]
+  },
+  {
+   "at": "2026-12-25T15:07:40.225Z",
+   "ok": 10,
+   "failed": [
+    "check",
+    "news"
+   ]
+  },
+  {
+   "at": "2026-12-25T14:52:47.368Z",
+   "ok": 10,
+   "failed": []
+  },
+  {
+   "at": "2026-12-25T14:37:20.261Z",
+   "ok": 10,
+   "failed": []
+  },
+  {
+   "at": "2026-12-25T09:03:58.457Z",
+   "ok": 9,
+   "failed": []
+  },
+  {
+   "at": "2026-12-25T08:55:20.083Z",
+   "ok": 9,
+   "failed": []
+  },
+  {
+   "at": "2026-12-25T07:05:55.934Z",
+   "ok": 9,
+   "failed": []
+  },
+  {
+   "at": "2026-12-25T07:02:07.144Z",
+   "ok": 9,
+   "failed": []
+  },
+  {
+   "at": "2026-12-25T06:55:52.427Z",
+   "ok": 9,
+   "failed": []
+  },
+  {
+   "at": "2026-12-25T06:49:44.988Z",
+   "ok": 8,
+   "failed": [
+    "news"
+   ]
+  },
+  {
+   "at": "2026-12-25T06:45:27.040Z",
+   "ok": 8,
+   "failed": [
+    "news"
+   ]
+  },
+  {
+   "at": "2026-12-24T23:05:35.094Z",
+   "ok": 8,
+   "failed": [
+    "news"
+   ]
+  },
+  {
+   "at": "2026-12-24T23:00:03.465Z",
+   "ok": 8,
+   "failed": [
+    "news"
+   ]
+  },
+  {
+   "at": "2026-12-24T22:31:45.422Z",
+   "ok": 8,
+   "failed": [
+    "news"
+   ]
+  },
+  {
+   "at": "2026-12-24T19:47:57.843Z",
+   "ok": 5,
+   "failed": []
+  },
+  {
+   "at": "2026-12-24T19:45:57.900Z",
+   "ok": 4,
+   "failed": [
+    "news"
+   ]
+  },
+  {
+   "at": "2026-12-24T19:43:40.217Z",
+   "ok": 4,
+   "failed": [
+    "news"
+   ]
+  },
+  {
+   "at": "2026-12-24T19:34:41.361Z",
+   "ok": 4,
+   "failed": [
+    "news"
+   ]
+  },
+  {
+   "at": "2026-12-24T19:32:40.618Z",
+   "ok": 4,
+   "failed": [
+    "news"
+   ]
+  },
+  {
+   "at": "2026-12-24T19:28:40.015Z",
+   "ok": 5,
+   "failed": []
+  },
+  {
+   "at": "2026-12-24T19:12:11.797Z",
+   "ok": 5,
+   "failed": []
+  },
+  {
+   "at": "2026-12-24T19:02:43.612Z",
+   "ok": 5,
+   "failed": []
+  },
+  {
+   "at": "2026-12-24T18:49:08.145Z",
+   "ok": 5,
+   "failed": [
+    "pib-releases"
+   ]
+  }
+ ]
+}

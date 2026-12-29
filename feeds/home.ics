@@ -1,0 +1,73 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Delhi Air Check//Curbs//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Delhi pollution curbs: Household or RWA
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:d7b2decf27af49d3@delhi-air-check
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20261021
+DTEND;VALUE=DATE:20261022
+SUMMARY:GRAP Stage I begins: 2 duties start for a household or RWA
+DESCRIPTION:Starts:\n- Diesel generators may not be a regular source of p
+ ower. CAQM's Direction 76 says which may run. Not covered: Lifts\, hospi
+ tals and other listed emergency services. (GRAP\, Stage I\, 17 and 18)\n
+ - Court orders on firecrackers are enforced. (GRAP\, Stage I\, 15)\nOrde
+ r: CAQM\, 2026-10-21. Second source: Environment Ministry's reply to Par
+ liament\, 21 December 2026\, https://www.pib.gov.in/PressReleasePage.asp
+ x?PRID=2352365&reg=48&lang=2\n\nhttps://yashkaushal95.github.io/delhi-ai
+ r-check/app/#rules/home/2026-10-21
+URL:https://yashkaushal95.github.io/delhi-air-check/app/#rules/home/2026-
+ 10-21
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2db16a6e7fd64ec4@delhi-air-check
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:1 ban starts for a household or RWA
+DESCRIPTION:Starts:\n- No open burning of waste\, leaves\, plastic or bio
+ mass. RWAs and societies answer for their premises and must give staff e
+ lectric or other clean heating where it is needed. (Delhi's winter notif
+ ication)\n\nhttps://yashkaushal95.github.io/delhi-air-check/app/#rules/h
+ ome/2026-11-01
+URL:https://yashkaushal95.github.io/delhi-air-check/app/#rules/home/2026-
+ 11-01
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:26a81f6eb86a6b43@delhi-air-check
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20261102
+DTEND;VALUE=DATE:20261103
+SUMMARY:GRAP Stage II begins: 1 duty starts for a household or RWA
+DESCRIPTION:Starts:\n- RWAs must provide electric heaters to security\, s
+ anitation and garden staff. (GRAP\, Stage II\, 6)\nOrder: CAQM\, 2026-11
+ -02. Second source: Environment Ministry's reply to Parliament\, 21 Dece
+ mber 2026\, https://www.pib.gov.in/PressReleasePage.aspx?PRID=2352365&re
+ g=48&lang=2\n\nhttps://yashkaushal95.github.io/delhi-air-check/app/#rule
+ s/home/2026-11-02
+URL:https://yashkaushal95.github.io/delhi-air-check/app/#rules/home/2026-
+ 11-02
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ce48178ca4c9dcbf@delhi-air-check
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:1 ban ends for a household or RWA
+DESCRIPTION:Ends:\n- No open burning of waste\, leaves\, plastic or bioma
+ ss. RWAs and societies answer for their premises and must give staff ele
+ ctric or other clean heating where it is needed. (Delhi's winter notific
+ ation)\n\nhttps://yashkaushal95.github.io/delhi-air-check/app/#rules/hom
+ e/2027-03-01
+URL:https://yashkaushal95.github.io/delhi-air-check/app/#rules/home/2027-
+ 03-01
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

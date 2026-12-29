@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Delhi Air Check//Curbs//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Delhi pollution curbs: Restaurant\, hotel or mall
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:da37ef7471350881@delhi-air-check
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20261021
+DTEND;VALUE=DATE:20261022
+SUMMARY:GRAP Stage I begins: 1 ban and 1 duty start for a restaurant\, ho
+ tel or mall
+DESCRIPTION:Starts:\n- No coal or firewood in tandoors. Use electric or g
+ as. (GRAP\, Stage I\, 20)\n- Diesel generators may not be a regular sour
+ ce of power. CAQM's Direction 76 says which may run. Not covered: Lifts\
+ , hospitals and other listed emergency services. (GRAP\, Stage I\, 17 an
+ d 18)\nOrder: CAQM\, 2026-10-21. Second source: Environment Ministry's r
+ eply to Parliament\, 21 December 2026\, https://www.pib.gov.in/PressRele
+ asePage.aspx?PRID=2352365&reg=48&lang=2\n\nhttps://yashkaushal95.github.
+ io/delhi-air-check/app/#rules/food/2026-10-21
+URL:https://yashkaushal95.github.io/delhi-air-check/app/#rules/food/2026-
+ 10-21
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,117 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Delhi Air Check//Curbs//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Delhi pollution curbs: Office
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:cb751233f332c645@delhi-air-check
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20261021
+DTEND;VALUE=DATE:20261022
+SUMMARY:GRAP Stage I begins: 1 duty starts for an office
+DESCRIPTION:Starts:\n- Diesel generators may not be a regular source of p
+ ower. CAQM's Direction 76 says which may run. Not covered: Lifts\, hospi
+ tals and other listed emergency services. (GRAP\, Stage I\, 17 and 18)\n
+ Order: CAQM\, 2026-10-21. Second source: Environment Ministry's reply to
+  Parliament\, 21 December 2026\, https://www.pib.gov.in/PressReleasePage
+ .aspx?PRID=2352365&reg=48&lang=2\n\nhttps://yashkaushal95.github.io/delh
+ i-air-check/app/#rules/office/2026-10-21
+URL:https://yashkaushal95.github.io/delhi-air-check/app/#rules/office/202
+ 6-10-21
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b1dd0ebcbb1a8ed0@delhi-air-check
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:2 duties start for an office
+DESCRIPTION:Starts:\n- No more than half the staff may be in the office. 
+ The rest work from home. Not covered: Essential and emergency services. 
+ (Delhi's winter notification)\n- Government hours are staggered: MCD fro
+ m 8:30 am\, Delhi government from 10 am. Private offices must stagger th
+ eirs too. (Delhi's winter notification)\n\nhttps://yashkaushal95.github.
+ io/delhi-air-check/app/#rules/office/2026-11-01
+URL:https://yashkaushal95.github.io/delhi-air-check/app/#rules/office/202
+ 6-11-01
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c7afa475add23b02@delhi-air-check
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20261102
+DTEND;VALUE=DATE:20261103
+SUMMARY:GRAP Stage II begins: 1 duty starts for an office
+DESCRIPTION:Starts:\n- Public offices and municipal bodies in Delhi and f
+ our nearby districts stagger their hours. (GRAP\, Stage II\, 7)\nOrder: 
+ CAQM\, 2026-11-02. Second source: Environment Ministry's reply to Parlia
+ ment\, 21 December 2026\, https://www.pib.gov.in/PressReleasePage.aspx?P
+ RID=2352365&reg=48&lang=2\n\nhttps://yashkaushal95.github.io/delhi-air-c
+ heck/app/#rules/office/2026-11-02
+URL:https://yashkaushal95.github.io/delhi-air-check/app/#rules/office/202
+ 6-11-02
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:46ff4cdd4c153c46@delhi-air-check
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20261106
+DTEND;VALUE=DATE:20261107
+SUMMARY:GRAP Stage III begins: 1 piece of advice starts for an office
+DESCRIPTION:Starts:\n- Governments decide whether offices across NCR drop
+  to half strength. (GRAP\, Stage III\, 9 and 10)\nOrder: CAQM\, 2026-11-
+ 06. Second source: Environment Ministry's reply to Parliament\, 21 Decem
+ ber 2026\, https://www.pib.gov.in/PressReleasePage.aspx?PRID=2352365&reg
+ =48&lang=2\n\nhttps://yashkaushal95.github.io/delhi-air-check/app/#rules
+ /office/2026-11-06
+URL:https://yashkaushal95.github.io/delhi-air-check/app/#rules/office/202
+ 6-11-06
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:685c32803d2510ea@delhi-air-check
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261118
+SUMMARY:GRAP Stage III ends: 1 piece of advice ends for an office
+DESCRIPTION:Ends:\n- Governments decide whether offices across NCR drop t
+ o half strength. (GRAP\, Stage III\, 9 and 10)\nOrder: CAQM\, 2026-11-17
+ . Second source: Press release\, 17 November 2026\, https://www.pib.gov.
+ in/PressReleasePage.aspx?PRID=2337619&reg=48&lang=2\n\nhttps://yashkaush
+ al95.github.io/delhi-air-check/app/#rules/office/2026-11-17
+URL:https://yashkaushal95.github.io/delhi-air-check/app/#rules/office/202
+ 6-11-17
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c79a948cd6826182@delhi-air-check
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:1 duty ends for an office
+DESCRIPTION:Ends:\n- No more than half the staff may be in the office. Th
+ e rest work from home. Not covered: Essential and emergency services. (D
+ elhi's winter notification)\n\nhttps://yashkaushal95.github.io/delhi-air
+ -check/app/#rules/office/2027-02-01
+URL:https://yashkaushal95.github.io/delhi-air-check/app/#rules/office/202
+ 7-02-01
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4a9a70a1b22b8bb1@delhi-air-check
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:1 duty ends for an office
+DESCRIPTION:Ends:\n- Government hours are staggered: MCD from 8:30 am\, D
+ elhi government from 10 am. Private offices must stagger theirs too. (De
+ lhi's winter notification)\n\nhttps://yashkaushal95.github.io/delhi-air-
+ check/app/#rules/office/2027-03-01
+URL:https://yashkaushal95.github.io/delhi-air-check/app/#rules/office/202
+ 7-03-01
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

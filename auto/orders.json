@@ -1,0 +1,103 @@
+{
+ "source": "CAQM, GRAP orders",
+ "page": "https://caqm.nic.in/landingpage/pages/grap/grap-orders",
+ "orders": [
+  {
+   "date": "2026-11-17",
+   "listed": "2026-11-17",
+   "title": "Order dated 17.11.2026 - Revocation of actions under Stage III ('Severe' category, AQI range 401-450) of GRAP and intensifying actions under Stage-I & II of Graded Response Action Plan",
+   "act": "lifted",
+   "stage": 3,
+   "second": {
+    "by": "Press release, 17 November 2026",
+    "link": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2337619&reg=48&lang=2",
+    "how": "on the reviewed list"
+   }
+  },
+  {
+   "date": "2026-11-06",
+   "listed": "2026-11-06",
+   "title": "Invocation of actions under Stage-III ('Severe' Air Quality, AQI: 401-450) of extant schedule of GRAP in Delhi-NCR",
+   "act": "imposed",
+   "stage": 3,
+   "second": {
+    "by": "Environment Ministry's reply to Parliament, 21 December 2026",
+    "link": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2352365&reg=48&lang=2",
+    "how": "on the reviewed list"
+   }
+  },
+  {
+   "date": "2026-11-02",
+   "listed": "2026-11-02",
+   "title": "Order dated 02.11. 2026 - Implementation of actions under Stage-II ('Very Poor' Air Quality, AQI: 301-400) of extant schedule of GRAP in Delhi-NCR",
+   "act": "imposed",
+   "stage": 2,
+   "second": {
+    "by": "Environment Ministry's reply to Parliament, 21 December 2026",
+    "link": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2352365&reg=48&lang=2",
+    "how": "on the reviewed list"
+   }
+  },
+  {
+   "date": "2026-10-30",
+   "listed": "2026-11-01",
+   "title": "Order dated 30.10.2026- Implementation of precautionary measures for prevention and control of air pollution in Delhi-NCR during 05th to 20th November, 2026",
+   "act": "other",
+   "stage": null,
+   "second": null
+  },
+  {
+   "date": "2026-10-21",
+   "listed": "2026-10-21",
+   "title": "Order dated 21.10.2026 - Implementation of actions under Stage-I (Poor Air Quality, AQI: 201-300) of extant schedule of GRAP in Delhi-NCR",
+   "act": "imposed",
+   "stage": 1,
+   "second": {
+    "by": "Environment Ministry's reply to Parliament, 21 December 2026",
+    "link": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2352365&reg=48&lang=2",
+    "how": "on the reviewed list"
+   }
+  },
+  {
+   "date": "2026-05-29",
+   "listed": "2026-05-29",
+   "title": "Order dated 29.05.2026 - Revocation of actions under Stage-I (Poor Air Quality, AQI: 201-300) of extant schedule of GRAP in Delhi-NCR",
+   "act": "lifted",
+   "stage": 1,
+   "second": null
+  },
+  {
+   "date": "2026-05-19",
+   "listed": "2026-05-19",
+   "title": "Order dated 19.05.2026 - Implementation of actions under Stage-I (Poor Air Quality, AQI 201-300) of extant schedule of GRAP in Delhi-NCR",
+   "act": "imposed",
+   "stage": 1,
+   "second": null
+  },
+  {
+   "date": "2026-05-04",
+   "listed": "2026-05-04",
+   "title": "Order dated 04.05.2026 - Revocation of actions under Stage - I (Poor Air Quality, AQI 201 - 300) of extant schedule of GRAP in Delhi-NCR",
+   "act": "lifted",
+   "stage": 1,
+   "second": null
+  },
+  {
+   "date": "2026-04-16",
+   "listed": "2026-04-16",
+   "title": "Order dated 16.04.2026 - Implementation of actions under Stage-I (Poor Air Quality, AQI: 201-300) of extant schedule of GRAP in Delhi-NCR",
+   "act": "imposed",
+   "stage": 1,
+   "second": null
+  },
+  {
+   "date": "2026-03-16",
+   "listed": "2026-03-16",
+   "title": "Order dated 16.03.2026 - Revocation of actions under Stage - I (Poor Air Quality, AQI 201 - 300) of extant schedule of GRAP in Delhi-NCR",
+   "act": "lifted",
+   "stage": 1,
+   "second": null
+  }
+ ],
+ "readAt": "2026-12-29T08:52:29.836Z"
+}

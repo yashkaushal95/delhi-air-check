@@ -1,0 +1,1017 @@
+{
+ "source": "CPCB daily AQI bulletin",
+ "page": "https://cpcb.gov.in/",
+ "method": {
+  "date": "2026-12-28",
+  "text": "In case of a city with multiple monitoring locations, average value is used to indicate air quality. Air quality may show variations across locations, and averaging is not a scientifically sound approach. However, for the sake of simplicity this method is being followed. For AQI of monitoring locations, website (http://cpcb.gov.in) may be referred. * The data available at the portal is provided by different agencies. Any use of this data in research publication or any other form of publication shall duly acknowledge the contribution of respective agencies in generating the data. Health Statements for AQI Categories AQI Category Color Code Possible Health Impacts 0-50 Good Minimal Impact 51-100 Satisfactory Minor breathing discomfort to sensitive people 101-200 Moderate Breathing discomfort to the people with lungs, asthma and heart diseases 201-300 Poor Breathing discomfort to most people on prolonged exposure 301-400 Very Poor Respiratory illness on prolonged exposure 401-500 Severe Affects healthy people and seriously impacts those with existing diseases"
+ },
+ "days": [
+  {
+   "date": "2026-10-01",
+   "aqi": 166,
+   "category": "Moderate",
+   "pollutants": [
+    "PM10"
+   ],
+   "counted": 44,
+   "total": 46,
+   "file": "51ea05d8feeb2eac"
+  },
+  {
+   "date": "2026-10-02",
+   "aqi": 174,
+   "category": "Moderate",
+   "pollutants": [
+    "PM10",
+    "PM2.5"
+   ],
+   "counted": 43,
+   "total": 46,
+   "file": "2ba6d569168a108f"
+  },
+  {
+   "date": "2026-10-03",
+   "aqi": 171,
+   "category": "Moderate",
+   "pollutants": [
+    "PM10"
+   ],
+   "counted": 44,
+   "total": 46,
+   "file": "4b86704d8302e9a0"
+  },
+  {
+   "date": "2026-10-04",
+   "aqi": 187,
+   "category": "Moderate",
+   "pollutants": [
+    "PM10"
+   ],
+   "counted": 43,
+   "total": 46,
+   "file": "3b79e6f75eb7f1f3"
+  },
+  {
+   "date": "2026-10-05",
+   "aqi": 184,
+   "category": "Moderate",
+   "pollutants": [
+    "PM10"
+   ],
+   "counted": 44,
+   "total": 46,
+   "file": "d0012c5faab67fe3"
+  },
+  {
+   "date": "2026-10-06",
+   "aqi": 179,
+   "category": "Moderate",
+   "pollutants": [
+    "PM10"
+   ],
+   "counted": 44,
+   "total": 46,
+   "file": "fd9820fcadbe7237"
+  },
+  {
+   "date": "2026-10-07",
+   "aqi": 136,
+   "category": "Moderate",
+   "pollutants": [
+    "PM10",
+    "O3"
+   ],
+   "counted": 45,
+   "total": 49,
+   "file": "25f783d2ebbe2662"
+  },
+  {
+   "date": "2026-10-08",
+   "aqi": 162,
+   "category": "Moderate",
+   "pollutants": [
+    "PM10"
+   ],
+   "counted": 44,
+   "total": 49,
+   "file": "9b1cd8297f8cc81c"
+  },
+  {
+   "date": "2026-10-09",
+   "aqi": 176,
+   "category": "Moderate",
+   "pollutants": [
+    "PM10",
+    "PM2.5"
+   ],
+   "counted": 48,
+   "total": 50,
+   "file": "2d6ae1c8786839d6"
+  },
+  {
+   "date": "2026-10-10",
+   "aqi": 122,
+   "category": "Moderate",
+   "pollutants": [
+    "PM10"
+   ],
+   "counted": 46,
+   "total": 50,
+   "file": "b4c33373d728c960"
+  },
+  {
+   "date": "2026-10-11",
+   "aqi": 111,
+   "category": "Moderate",
+   "pollutants": [
+    "PM10"
+   ],
+   "counted": 52,
+   "total": 56,
+   "file": "be7a60c65c807821"
+  },
+  {
+   "date": "2026-10-12",
+   "aqi": 83,
+   "category": "Satisfactory",
+   "pollutants": [
+    "CO",
+    "O3"
+   ],
+   "counted": 51,
+   "total": 57,
+   "file": "e1d995932cfa887f"
+  },
+  {
+   "date": "2026-10-13",
+   "aqi": 158,
+   "category": "Moderate",
+   "pollutants": [
+    "PM2.5"
+   ],
+   "counted": 53,
+   "total": 59,
+   "file": "de57018f185030e7"
+  },
+  {
+   "date": "2026-10-14",
+   "aqi": 181,
+   "category": "Moderate",
+   "pollutants": [
+    "PM2.5"
+   ],
+   "counted": 56,
+   "total": 59,
+   "file": "3712a6479e65508b"
+  },
+  {
+   "date": "2026-10-15",
+   "aqi": 149,
+   "category": "Moderate",
+   "pollutants": [
+    "PM2.5"
+   ],
+   "counted": 56,
+   "total": 59,
+   "file": "c83d599305947e34"
+  },
+  {
+   "date": "2026-10-16",
+   "aqi": 90,
+   "category": "Satisfactory",
+   "pollutants": [
+    "PM2.5",
+    "CO"
+   ],
+   "counted": 54,
+   "total": 59,
+   "file": "79997728dc0c1941"
+  },
+  {
+   "date": "2026-10-17",
+   "aqi": 159,
+   "category": "Moderate",
+   "pollutants": [
+    "PM2.5"
+   ],
+   "counted": 55,
+   "total": 59,
+   "file": "36570c8f0312f571"
+  },
+  {
+   "date": "2026-10-18",
+   "aqi": 187,
+   "category": "Moderate",
+   "pollutants": [
+    "PM2.5"
+   ],
+   "counted": 58,
+   "total": 59,
+   "file": "06e31767ad44c4f8"
+  },
+  {
+   "date": "2026-10-19",
+   "aqi": 139,
+   "category": "Moderate",
+   "pollutants": [
+    "O3",
+    "PM10"
+   ],
+   "counted": 55,
+   "total": 59,
+   "file": "9769afe1d61953c7"
+  },
+  {
+   "date": "2026-10-20",
+   "aqi": 179,
+   "category": "Moderate",
+   "pollutants": [
+    "PM2.5"
+   ],
+   "counted": 54,
+   "total": 59,
+   "file": "c7f9af2e9a3f6e4b"
+  },
+  {
+   "date": "2026-10-21",
+   "aqi": 245,
+   "category": "Poor",
+   "pollutants": [
+    "PM2.5",
+    "PM10"
+   ],
+   "counted": 55,
+   "total": 59,
+   "file": "e28c3c15327e13c7"
+  },
+  {
+   "date": "2026-10-22",
+   "aqi": 223,
+   "category": "Poor",
+   "pollutants": [
+    "PM2.5",
+    "PM10"
+   ],
+   "counted": 54,
+   "total": 59,
+   "file": "2fd091e6669769c8"
+  },
+  {
+   "date": "2026-10-23",
+   "aqi": 230,
+   "category": "Poor",
+   "pollutants": [
+    "PM2.5"
+   ],
+   "counted": 56,
+   "total": 59,
+   "file": "94fe611bad4b12af"
+  },
+  {
+   "date": "2026-10-24",
+   "aqi": 191,
+   "category": "Moderate",
+   "pollutants": [
+    "PM2.5",
+    "PM10"
+   ],
+   "counted": 57,
+   "total": 59,
+   "file": "2f9765475acaaf81"
+  },
+  {
+   "date": "2026-10-25",
+   "aqi": 153,
+   "category": "Moderate",
+   "pollutants": [
+    "PM10"
+   ],
+   "counted": 52,
+   "total": 59,
+   "file": "89d9a1b8ec295e01"
+  },
+  {
+   "date": "2026-10-26",
+   "aqi": 174,
+   "category": "Moderate",
+   "pollutants": [
+    "PM2.5",
+    "PM10"
+   ],
+   "counted": 57,
+   "total": 59,
+   "file": "d3eaed4340c86dc4"
+  },
+  {
+   "date": "2026-10-27",
+   "aqi": 197,
+   "category": "Moderate",
+   "pollutants": [
+    "PM2.5"
+   ],
+   "counted": 55,
+   "total": 59,
+   "file": "29847a8ec4c0219c"
+  },
+  {
+   "date": "2026-10-28",
+   "aqi": 229,
+   "category": "Poor",
+   "pollutants": [
+    "PM2.5",
+    "PM10"
+   ],
+   "counted": 58,
+   "total": 59,
+   "file": "96dfdc9d22a8bff0"
+  },
+  {
+   "date": "2026-10-29",
+   "aqi": 222,
+   "category": "Poor",
+   "pollutants": [
+    "PM2.5",
+    "PM10"
+   ],
+   "counted": 58,
+   "total": 59,
+   "file": "fe654e12e31c3da6"
+  },
+  {
+   "date": "2026-10-30",
+   "aqi": 60,
+   "category": "Satisfactory",
+   "pollutants": [
+    "CO"
+   ],
+   "counted": 53,
+   "total": 59,
+   "file": "9dc942be859e493f"
+  },
+  {
+   "date": "2026-10-31",
+   "aqi": 117,
+   "category": "Moderate",
+   "pollutants": [
+    "PM2.5"
+   ],
+   "counted": 58,
+   "total": 59,
+   "file": "cdd4b357d3e4cd61"
+  },
+  {
+   "date": "2026-11-01",
+   "aqi": 261,
+   "category": "Poor",
+   "pollutants": [
+    "PM2.5"
+   ],
+   "counted": 57,
+   "total": 59,
+   "file": "f84af9530b5f57e1"
+  },
+  {
+   "date": "2026-11-02",
+   "aqi": 324,
+   "category": "Very Poor",
+   "pollutants": [
+    "PM2.5"
+   ],
+   "counted": 58,
+   "total": 59,
+   "file": "9c6a6b3f34b0d0e2"
+  },
+  {
+   "date": "2026-11-03",
+   "aqi": 350,
+   "category": "Very Poor",
+   "pollutants": [
+    "PM2.5"
+   ],
+   "counted": 57,
+   "total": 59,
+   "file": "c4e075eeaf86946e"
+  },
+  {
+   "date": "2026-11-04",
+   "aqi": 377,
+   "category": "Very Poor",
+   "pollutants": [
+    "PM10",
+    "PM2.5"
+   ],
+   "counted": 59,
+   "total": 59,
+   "file": "5fde398de8303ee9"
+  },
+  {
+   "date": "2026-11-05",
+   "aqi": 369,
+   "category": "Very Poor",
+   "pollutants": [
+    "PM2.5",
+    "PM10"
+   ],
+   "counted": 59,
+   "total": 59,
+   "file": "9e1dc60289999930"
+  },
+  {
+   "date": "2026-11-06",
+   "aqi": 382,
+   "category": "Very Poor",
+   "pollutants": [
+    "PM2.5"
+   ],
+   "counted": 57,
+   "total": 59,
+   "file": "17e6dbfdea4ac3bf"
+  },
+  {
+   "date": "2026-11-07",
+   "aqi": 369,
+   "category": "Very Poor",
+   "pollutants": [
+    "PM10",
+    "PM2.5"
+   ],
+   "counted": 59,
+   "total": 59,
+   "file": "3c10f517fe899fe8"
+  },
+  {
+   "date": "2026-11-08",
+   "aqi": 376,
+   "category": "Very Poor",
+   "pollutants": [
+    "PM2.5"
+   ],
+   "counted": 59,
+   "total": 59,
+   "file": "86d05fd356acfc41"
+  },
+  {
+   "date": "2026-11-09",
+   "aqi": 344,
+   "category": "Very Poor",
+   "pollutants": [
+    "PM2.5"
+   ],
+   "counted": 47,
+   "total": 59,
+   "file": "3991b7aac50a0f0f"
+  },
+  {
+   "date": "2026-11-10",
+   "aqi": 299,
+   "category": "Poor",
+   "pollutants": [
+    "PM10",
+    "PM2.5"
+   ],
+   "counted": 58,
+   "total": 59,
+   "file": "826e3af435a3e1c9"
+  },
+  {
+   "date": "2026-11-11",
+   "aqi": 313,
+   "category": "Very Poor",
+   "pollutants": [
+    "PM2.5",
+    "PM10"
+   ],
+   "counted": 58,
+   "total": 59,
+   "file": "50c192ebd778e3ca"
+  },
+  {
+   "date": "2026-11-12",
+   "aqi": 350,
+   "category": "Very Poor",
+   "pollutants": [
+    "PM10",
+    "PM2.5"
+   ],
+   "counted": 57,
+   "total": 59,
+   "file": "35f5b63dd52352fb"
+  },
+  {
+   "date": "2026-11-13",
+   "aqi": 373,
+   "category": "Very Poor",
+   "pollutants": [
+    "PM10",
+    "PM2.5"
+   ],
+   "counted": 59,
+   "total": 59,
+   "file": "0d0d172999716190"
+  },
+  {
+   "date": "2026-11-14",
+   "aqi": 367,
+   "category": "Very Poor",
+   "pollutants": [
+    "PM2.5",
+    "PM10"
+   ],
+   "counted": 59,
+   "total": 59,
+   "file": "60675dcc346846ca"
+  },
+  {
+   "date": "2026-11-15",
+   "aqi": 290,
+   "category": "Poor",
+   "pollutants": [
+    "PM10",
+    "PM2.5"
+   ],
+   "counted": 58,
+   "total": 59,
+   "file": "9333cd34a829c9eb"
+  },
+  {
+   "date": "2026-11-16",
+   "aqi": 275,
+   "category": "Poor",
+   "pollutants": [
+    "PM2.5"
+   ],
+   "counted": 59,
+   "total": 59,
+   "file": "c67b3c5b95a9a698"
+  },
+  {
+   "date": "2026-11-17",
+   "aqi": 204,
+   "category": "Poor",
+   "pollutants": [
+    "PM2.5"
+   ],
+   "counted": 58,
+   "total": 59,
+   "file": "d57e090bd69eb4d2"
+  },
+  {
+   "date": "2026-11-18",
+   "aqi": 232,
+   "category": "Poor",
+   "pollutants": [
+    "PM2.5"
+   ],
+   "counted": 58,
+   "total": 59,
+   "file": "13628aaa7047d688"
+  },
+  {
+   "date": "2026-11-19",
+   "aqi": 280,
+   "category": "Poor",
+   "pollutants": [
+    "PM2.5"
+   ],
+   "counted": 56,
+   "total": 59,
+   "file": "174496854914a596"
+  },
+  {
+   "date": "2026-11-20",
+   "aqi": 270,
+   "category": "Poor",
+   "pollutants": [
+    "PM2.5"
+   ],
+   "counted": 57,
+   "total": 59,
+   "file": "c0e36dc088c25a8f"
+  },
+  {
+   "date": "2026-11-21",
+   "aqi": 265,
+   "category": "Poor",
+   "pollutants": [
+    "PM2.5"
+   ],
+   "counted": 56,
+   "total": 59,
+   "file": "a4b56ffb10eaefd1"
+  },
+  {
+   "date": "2026-11-22",
+   "aqi": 239,
+   "category": "Poor",
+   "pollutants": [
+    "PM2.5"
+   ],
+   "counted": 56,
+   "total": 59,
+   "file": "98ae8228225cbcda"
+  },
+  {
+   "date": "2026-11-23",
+   "aqi": 260,
+   "category": "Poor",
+   "pollutants": [
+    "PM2.5"
+   ],
+   "counted": 58,
+   "total": 59,
+   "file": "da1625dfaa1e845a"
+  },
+  {
+   "date": "2026-11-24",
+   "aqi": 227,
+   "category": "Poor",
+   "pollutants": [
+    "PM2.5"
+   ],
+   "counted": 58,
+   "total": 59,
+   "file": "140f70d9664f0926"
+  },
+  {
+   "date": "2026-11-25",
+   "aqi": 220,
+   "category": "Poor",
+   "pollutants": [
+    "PM10",
+    "PM2.5"
+   ],
+   "counted": 56,
+   "total": 59,
+   "file": "b79cc63c238d971c"
+  },
+  {
+   "date": "2026-11-26",
+   "aqi": 224,
+   "category": "Poor",
+   "pollutants": [
+    "PM2.5"
+   ],
+   "counted": 54,
+   "total": 59,
+   "file": "9b548d0e67dbadee"
+  },
+  {
+   "date": "2026-11-27",
+   "aqi": 226,
+   "category": "Poor",
+   "pollutants": [
+    "PM10",
+    "PM2.5"
+   ],
+   "counted": 56,
+   "total": 59,
+   "file": "b8ef9fbf84eb97a8"
+  },
+  {
+   "date": "2026-11-28",
+   "aqi": 293,
+   "category": "Poor",
+   "pollutants": [
+    "PM2.5",
+    "PM10"
+   ],
+   "counted": 59,
+   "total": 59,
+   "file": "87f526519a8fc297"
+  },
+  {
+   "date": "2026-11-29",
+   "aqi": 311,
+   "category": "Very Poor",
+   "pollutants": [
+    "PM2.5"
+   ],
+   "counted": 59,
+   "total": 59,
+   "file": "4e2c55cbedad213c"
+  },
+  {
+   "date": "2026-11-30",
+   "aqi": 285,
+   "category": "Poor",
+   "pollutants": [
+    "PM2.5"
+   ],
+   "counted": 58,
+   "total": 59,
+   "file": "747e746588ef1286"
+  },
+  {
+   "date": "2026-12-01",
+   "aqi": 284,
+   "category": "Poor",
+   "pollutants": [
+    "PM2.5"
+   ],
+   "counted": 59,
+   "total": 59,
+   "file": "73e69a8676a0f9ad"
+  },
+  {
+   "date": "2026-12-02",
+   "aqi": 293,
+   "category": "Poor",
+   "pollutants": [
+    "PM2.5"
+   ],
+   "counted": 57,
+   "total": 59,
+   "file": "0808ec18569bfaf0"
+  },
+  {
+   "date": "2026-12-03",
+   "aqi": 310,
+   "category": "Very Poor",
+   "pollutants": [
+    "PM2.5"
+   ],
+   "counted": 58,
+   "total": 59,
+   "file": "ee56314d215ccaa3"
+  },
+  {
+   "date": "2026-12-04",
+   "aqi": 308,
+   "category": "Very Poor",
+   "pollutants": [
+    "PM2.5"
+   ],
+   "counted": 57,
+   "total": 59,
+   "file": "55b66833603cf30b"
+  },
+  {
+   "date": "2026-12-05",
+   "aqi": 314,
+   "category": "Very Poor",
+   "pollutants": [
+    "PM2.5"
+   ],
+   "counted": 57,
+   "total": 59,
+   "file": "576a31efb9e454cf"
+  },
+  {
+   "date": "2026-12-06",
+   "aqi": 344,
+   "category": "Very Poor",
+   "pollutants": [
+    "PM2.5"
+   ],
+   "counted": 59,
+   "total": 59,
+   "file": "e79ec8d21a671e32"
+  },
+  {
+   "date": "2026-12-07",
+   "aqi": 194,
+   "category": "Moderate",
+   "pollutants": [
+    "PM2.5"
+   ],
+   "counted": 57,
+   "total": 59,
+   "file": "11ec4e9a4f62256b"
+  },
+  {
+   "date": "2026-12-08",
+   "aqi": 130,
+   "category": "Moderate",
+   "pollutants": [
+    "NO2",
+    "PM2.5"
+   ],
+   "counted": 58,
+   "total": 59,
+   "file": "e07cba00ce9cffae"
+  },
+  {
+   "date": "2026-12-09",
+   "aqi": 171,
+   "category": "Moderate",
+   "pollutants": [
+    "PM2.5",
+    "PM10"
+   ],
+   "counted": 59,
+   "total": 59,
+   "file": "6a8d8a3434cce428"
+  },
+  {
+   "date": "2026-12-10",
+   "aqi": 237,
+   "category": "Poor",
+   "pollutants": [
+    "PM2.5"
+   ],
+   "counted": 57,
+   "total": 59,
+   "file": "763c20d110275e00"
+  },
+  {
+   "date": "2026-12-11",
+   "aqi": 294,
+   "category": "Poor",
+   "pollutants": [
+    "PM2.5"
+   ],
+   "counted": 59,
+   "total": 59,
+   "file": "8430eaea98b287c7"
+  },
+  {
+   "date": "2026-12-12",
+   "aqi": 257,
+   "category": "Poor",
+   "pollutants": [
+    "PM2.5"
+   ],
+   "counted": 58,
+   "total": 59,
+   "file": "3e2156cf24039c5d"
+  },
+  {
+   "date": "2026-12-13",
+   "aqi": 150,
+   "category": "Moderate",
+   "pollutants": [
+    "PM2.5",
+    "PM10"
+   ],
+   "counted": 59,
+   "total": 59,
+   "file": "6c838a283eb0665b"
+  },
+  {
+   "date": "2026-12-14",
+   "aqi": 183,
+   "category": "Moderate",
+   "pollutants": [
+    "PM2.5"
+   ],
+   "counted": 59,
+   "total": 59,
+   "file": "827e196acea9b230"
+  },
+  {
+   "date": "2026-12-15",
+   "aqi": 210,
+   "category": "Poor",
+   "pollutants": [
+    "PM2.5"
+   ],
+   "counted": 59,
+   "total": 59,
+   "file": "7260ecdd4c046884"
+  },
+  {
+   "date": "2026-12-16",
+   "aqi": 287,
+   "category": "Poor",
+   "pollutants": [
+    "PM2.5"
+   ],
+   "counted": 58,
+   "total": 59,
+   "file": "985059705f0b1d4d"
+  },
+  {
+   "date": "2026-12-17",
+   "aqi": 322,
+   "category": "Very Poor",
+   "pollutants": [
+    "PM2.5"
+   ],
+   "counted": 59,
+   "total": 59,
+   "file": "072fdae99d6ed8a6"
+  },
+  {
+   "date": "2026-12-18",
+   "aqi": 250,
+   "category": "Poor",
+   "pollutants": [
+    "PM2.5"
+   ],
+   "counted": 59,
+   "total": 59,
+   "file": "2dce60a704a3b8f1"
+  },
+  {
+   "date": "2026-12-19",
+   "aqi": 248,
+   "category": "Poor",
+   "pollutants": [
+    "PM2.5"
+   ],
+   "counted": 59,
+   "total": 59,
+   "file": "305ccd41bc7ce5b6"
+  },
+  {
+   "date": "2026-12-20",
+   "aqi": 304,
+   "category": "Very Poor",
+   "pollutants": [
+    "PM2.5"
+   ],
+   "counted": 58,
+   "total": 59,
+   "file": "007bccc7ba23e311"
+  },
+  {
+   "date": "2026-12-21",
+   "aqi": 359,
+   "category": "Very Poor",
+   "pollutants": [
+    "PM2.5"
+   ],
+   "counted": 58,
+   "total": 59,
+   "file": "7c1c74d04ef648d0"
+  },
+  {
+   "date": "2026-12-22",
+   "aqi": 323,
+   "category": "Very Poor",
+   "pollutants": [
+    "PM2.5"
+   ],
+   "counted": 56,
+   "total": 59,
+   "file": "1a133906257f149d"
+  },
+  {
+   "date": "2026-12-23",
+   "aqi": 340,
+   "category": "Very Poor",
+   "pollutants": [
+    "PM2.5"
+   ],
+   "counted": 59,
+   "total": 59,
+   "file": "b12cc649a182c1c6"
+  },
+  {
+   "date": "2026-12-24",
+   "aqi": 373,
+   "category": "Very Poor",
+   "pollutants": [
+    "PM2.5"
+   ],
+   "counted": 59,
+   "total": 59,
+   "file": "1d0aafab6fea9e53"
+  },
+  {
+   "date": "2026-12-25",
+   "aqi": 344,
+   "category": "Very Poor",
+   "pollutants": [
+    "PM2.5"
+   ],
+   "counted": 59,
+   "total": 59,
+   "file": "09bac7fb89fadab9"
+  },
+  {
+   "date": "2026-12-26",
+   "aqi": 311,
+   "category": "Very Poor",
+   "pollutants": [
+    "PM2.5"
+   ],
+   "counted": 57,
+   "total": 59,
+   "file": "208f3657bc3a7fd0"
+  },
+  {
+   "date": "2026-12-27",
+   "aqi": 326,
+   "category": "Very Poor",
+   "pollutants": [
+    "PM2.5"
+   ],
+   "counted": 57,
+   "total": 59,
+   "file": "de4bfe8571061928"
+  },
+  {
+   "date": "2026-12-28",
+   "aqi": 274,
+   "category": "Poor",
+   "pollutants": [
+    "PM2.5"
+   ],
+   "counted": 59,
+   "total": 59,
+   "file": "d5026fbac8222f74"
+  }
+ ],
+ "readAt": "2026-12-29T08:52:29.836Z"
+}
