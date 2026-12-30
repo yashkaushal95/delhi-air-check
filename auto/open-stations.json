@@ -2,66 +2,36 @@
  "source": "CPCB, real-time AQI, on data.gov.in. Government Open Data License - India",
  "page": "https://www.data.gov.in/resource/real-time-air-quality-index-various-locations",
  "city": null,
- "at": "2026-12-30T06:00:00+05:30",
+ "at": "2026-12-30T07:00:00+05:30",
  "stations": [
   {
-   "name": "Sri Aurobindo Marg",
-   "newer": false,
-   "by": "DPCC",
-   "lat": 28.53135,
-   "lon": 77.19016,
-   "at": "2026-12-30T06:00:00+05:30",
-   "aqi": 252,
-   "main": "PM2.5"
-  },
-  {
-   "name": "Ghoga",
+   "name": "Burari",
    "newer": true,
    "by": "DPCC",
-   "lat": 28.81844,
-   "lon": 77.05793,
-   "at": "2026-12-30T06:00:00+05:30",
-   "aqi": 189,
+   "lat": 28.76967,
+   "lon": 77.20681,
+   "at": "2026-12-30T07:00:00+05:30",
+   "aqi": 148,
    "main": "PM10"
   },
   {
-   "name": "Najafgarh",
-   "newer": false,
+   "name": "Cantonment Area",
+   "newer": true,
    "by": "DPCC",
-   "lat": 28.57017,
-   "lon": 76.93376,
-   "at": "2026-12-30T06:00:00+05:30",
-   "aqi": 234,
+   "lat": 28.59417,
+   "lon": 77.1251,
+   "at": "2026-12-30T07:00:00+05:30",
+   "aqi": 158,
    "main": "PM2.5"
   },
   {
-   "name": "Wazirpur",
+   "name": "Sonia Vihar",
    "newer": false,
    "by": "DPCC",
-   "lat": 28.69979,
-   "lon": 77.16545,
-   "at": "2026-12-30T06:00:00+05:30",
-   "aqi": 283,
-   "main": "PM2.5"
-  },
-  {
-   "name": "Mundka",
-   "newer": false,
-   "by": "DPCC",
-   "lat": 28.68468,
-   "lon": 77.07657,
-   "at": "2026-12-30T06:00:00+05:30",
-   "aqi": 279,
-   "main": "PM2.5"
-  },
-  {
-   "name": "DTU",
-   "newer": false,
-   "by": "CPCB",
-   "lat": 28.75005,
-   "lon": 77.11126,
-   "at": "2026-12-30T06:00:00+05:30",
-   "aqi": 148,
+   "lat": 28.71051,
+   "lon": 77.24949,
+   "at": "2026-12-30T07:00:00+05:30",
+   "aqi": 275,
    "main": "PM2.5"
   },
   {
@@ -70,18 +40,238 @@
    "by": "DPCC",
    "lat": 28.68355,
    "lon": 77.07428,
-   "at": "2026-12-30T06:00:00+05:30",
-   "aqi": 111,
+   "at": "2026-12-30T07:00:00+05:30",
+   "aqi": 112,
    "main": "PM10"
   },
   {
-   "name": "Anand Vihar",
+   "name": "Ashok Vihar",
    "newer": false,
    "by": "DPCC",
-   "lat": 28.64762,
-   "lon": 77.31581,
-   "at": "2026-12-30T06:00:00+05:30",
-   "aqi": 146,
+   "lat": 28.69538,
+   "lon": 77.18166,
+   "at": "2026-12-30T07:00:00+05:30",
+   "aqi": 283,
+   "main": "PM2.5"
+  },
+  {
+   "name": "Dwarka-Sector 8",
+   "newer": false,
+   "by": "DPCC",
+   "lat": 28.57103,
+   "lon": 77.0719,
+   "at": "2026-12-30T07:00:00+05:30",
+   "aqi": 265,
+   "main": "PM2.5"
+  },
+  {
+   "name": "Dr. Karni Singh Shooting Range",
+   "newer": false,
+   "by": "DPCC",
+   "lat": 28.49857,
+   "lon": 77.26484,
+   "at": "2026-12-30T07:00:00+05:30",
+   "aqi": 241,
+   "main": "PM2.5"
+  },
+  {
+   "name": "IIT Delhi",
+   "newer": true,
+   "by": "IITM",
+   "lat": 28.54246,
+   "lon": 77.19165,
+   "at": "2026-12-30T07:00:00+05:30",
+   "aqi": 200,
+   "main": "PM2.5"
+  },
+  {
+   "name": "Maidan Garhi",
+   "newer": true,
+   "by": "DPCC",
+   "lat": 28.47567,
+   "lon": 77.21354,
+   "at": "2026-12-30T07:00:00+05:30",
+   "aqi": 111,
+   "main": "PM2.5"
+  },
+  {
+   "name": "R K Puram",
+   "newer": false,
+   "by": "DPCC",
+   "lat": 28.56326,
+   "lon": 77.18694,
+   "at": "2026-12-30T07:00:00+05:30",
+   "aqi": 268,
+   "main": "PM2.5"
+  },
+  {
+   "name": "ITO",
+   "newer": false,
+   "by": "CPCB",
+   "lat": 28.62862,
+   "lon": 77.24106,
+   "at": "2026-12-30T07:00:00+05:30",
+   "aqi": 258,
+   "main": "PM2.5"
+  },
+  {
+   "name": "Jharoda Kalan",
+   "newer": true,
+   "by": "DPCC",
+   "lat": 28.64527,
+   "lon": 76.95637,
+   "at": "2026-12-30T07:00:00+05:30",
+   "aqi": 204,
+   "main": "PM2.5"
+  },
+  {
+   "name": "Vasundhara Enclave",
+   "newer": true,
+   "by": "DPCC",
+   "lat": 28.6037,
+   "lon": 77.32164,
+   "at": "2026-12-30T07:00:00+05:30",
+   "aqi": 183,
+   "main": "PM10"
+  },
+  {
+   "name": "Okhla Phase-2",
+   "newer": false,
+   "by": "DPCC",
+   "lat": 28.53079,
+   "lon": 77.27125,
+   "at": "2026-12-30T07:00:00+05:30",
+   "aqi": 251,
+   "main": "PM2.5"
+  },
+  {
+   "name": "Sri Aurobindo Marg",
+   "newer": false,
+   "by": "DPCC",
+   "lat": 28.53135,
+   "lon": 77.19016,
+   "at": "2026-12-30T07:00:00+05:30",
+   "aqi": 253,
+   "main": "PM2.5"
+  },
+  {
+   "name": "Ghoga",
+   "newer": true,
+   "by": "DPCC",
+   "lat": 28.81844,
+   "lon": 77.05793,
+   "at": "2026-12-30T07:00:00+05:30",
+   "aqi": 194,
+   "main": "PM10"
+  },
+  {
+   "name": "Najafgarh",
+   "newer": false,
+   "by": "DPCC",
+   "lat": 28.57017,
+   "lon": 76.93376,
+   "at": "2026-12-30T07:00:00+05:30",
+   "aqi": 233,
+   "main": "PM2.5"
+  },
+  {
+   "name": "Wazirpur",
+   "newer": false,
+   "by": "DPCC",
+   "lat": 28.69979,
+   "lon": 77.16545,
+   "at": "2026-12-30T07:00:00+05:30",
+   "aqi": 286,
+   "main": "PM2.5"
+  },
+  {
+   "name": "Mundka",
+   "newer": false,
+   "by": "DPCC",
+   "lat": 28.68468,
+   "lon": 77.07657,
+   "at": "2026-12-30T07:00:00+05:30",
+   "aqi": 278,
+   "main": "PM2.5"
+  },
+  {
+   "name": "Talkatora Garden",
+   "newer": true,
+   "by": "DPCC",
+   "lat": 28.62181,
+   "lon": 77.19446,
+   "at": "2026-12-30T07:00:00+05:30",
+   "aqi": 158,
+   "main": "PM2.5"
+  },
+  {
+   "name": "Uttam Nagar",
+   "newer": true,
+   "by": "DPCC",
+   "lat": 28.63753,
+   "lon": 77.05712,
+   "at": "2026-12-30T07:00:00+05:30",
+   "aqi": 154,
+   "main": "PM10"
+  },
+  {
+   "name": "NIH Narela",
+   "newer": true,
+   "by": "DPCC",
+   "lat": 28.85845,
+   "lon": 77.09525,
+   "at": "2026-12-30T07:00:00+05:30",
+   "aqi": 137,
+   "main": "PM2.5"
+  },
+  {
+   "name": "Badarpur",
+   "newer": true,
+   "by": "DPCC",
+   "lat": 28.5133,
+   "lon": 77.32634,
+   "at": "2026-12-30T07:00:00+05:30",
+   "aqi": 111,
+   "main": "PM2.5"
+  },
+  {
+   "name": "Alipur",
+   "newer": false,
+   "by": "DPCC",
+   "lat": 28.81533,
+   "lon": 77.15301,
+   "at": "2026-12-30T07:00:00+05:30",
+   "aqi": 223,
+   "main": "PM2.5"
+  },
+  {
+   "name": "JNU",
+   "newer": true,
+   "by": "DPCC",
+   "lat": 28.54072,
+   "lon": 77.16854,
+   "at": "2026-12-30T07:00:00+05:30",
+   "aqi": 170,
+   "main": "PM2.5"
+  },
+  {
+   "name": "Commonwealth Sports Complex",
+   "newer": true,
+   "by": "DPCC",
+   "lat": 28.61583,
+   "lon": 77.27199,
+   "at": "2026-12-30T07:00:00+05:30",
+   "aqi": 164,
+   "main": "PM2.5"
+  },
+  {
+   "name": "Aya Nagar",
+   "newer": false,
+   "by": "IITM",
+   "lat": 28.47069,
+   "lon": 77.10994,
+   "at": "2026-12-30T07:00:00+05:30",
+   "aqi": 189,
    "main": "PM2.5"
   },
   {
@@ -90,7 +280,7 @@
    "by": "CPCB",
    "lat": 28.60909,
    "lon": 77.03254,
-   "at": "2026-12-30T06:00:00+05:30",
+   "at": "2026-12-30T07:00:00+05:30",
    "aqi": 146,
    "main": "PM2.5"
   },
@@ -100,8 +290,8 @@
    "by": "DPCC",
    "lat": 28.49362,
    "lon": 77.20116,
-   "at": "2026-12-30T06:00:00+05:30",
-   "aqi": 143,
+   "at": "2026-12-30T07:00:00+05:30",
+   "aqi": 147,
    "main": "PM2.5"
   },
   {
@@ -110,348 +300,8 @@
    "by": "DPCC",
    "lat": 28.67404,
    "lon": 77.13102,
-   "at": "2026-12-30T06:00:00+05:30",
-   "aqi": 259,
-   "main": "PM2.5"
-  },
-  {
-   "name": "Shadipur",
-   "newer": false,
-   "by": "CPCB",
-   "lat": 28.65148,
-   "lon": 77.14731,
-   "at": "2026-12-30T06:00:00+05:30",
-   "aqi": 117,
-   "main": "PM10"
-  },
-  {
-   "name": "Pusa",
-   "newer": false,
-   "by": "DPCC",
-   "lat": 28.63682,
-   "lon": 77.1736,
-   "at": "2026-12-30T06:00:00+05:30",
-   "aqi": 275,
-   "main": "PM2.5"
-  },
-  {
-   "name": "Sirifort",
-   "newer": false,
-   "by": "CPCB",
-   "lat": 28.55042,
-   "lon": 77.21594,
-   "at": "2026-12-30T06:00:00+05:30",
-   "aqi": 272,
-   "main": "PM2.5"
-  },
-  {
-   "name": "Tikri Kalan",
-   "newer": true,
-   "by": "DPCC",
-   "lat": 28.67518,
-   "lon": 76.98051,
-   "at": "2026-12-30T06:00:00+05:30",
-   "aqi": 211,
-   "main": "PM2.5"
-  },
-  {
-   "name": "Lodhi Road",
-   "newer": false,
-   "by": "IITM",
-   "lat": 28.58833,
-   "lon": 77.22167,
-   "at": "2026-12-30T06:00:00+05:30",
-   "aqi": 92,
-   "main": "PM2.5"
-  },
-  {
-   "name": "Talkatora Garden",
-   "newer": true,
-   "by": "DPCC",
-   "lat": 28.62181,
-   "lon": 77.19446,
-   "at": "2026-12-30T06:00:00+05:30",
-   "aqi": 155,
-   "main": "PM2.5"
-  },
-  {
-   "name": "NSUT Jaffarpur",
-   "newer": true,
-   "by": "DPCC",
-   "lat": 28.594,
-   "lon": 76.90942,
-   "at": "2026-12-30T06:00:00+05:30",
-   "aqi": 151,
-   "main": "PM2.5"
-  },
-  {
-   "name": "Uttam Nagar",
-   "newer": true,
-   "by": "DPCC",
-   "lat": 28.63753,
-   "lon": 77.05712,
-   "at": "2026-12-30T06:00:00+05:30",
-   "aqi": 153,
-   "main": "PM10"
-  },
-  {
-   "name": "NIH Narela",
-   "newer": true,
-   "by": "DPCC",
-   "lat": 28.85845,
-   "lon": 77.09525,
-   "at": "2026-12-30T06:00:00+05:30",
-   "aqi": 135,
-   "main": "PM2.5"
-  },
-  {
-   "name": "Dwarka-Sector 8",
-   "newer": false,
-   "by": "DPCC",
-   "lat": 28.57103,
-   "lon": 77.0719,
-   "at": "2026-12-30T06:00:00+05:30",
-   "aqi": 261,
-   "main": "PM2.5"
-  },
-  {
-   "name": "Dr. Karni Singh Shooting Range",
-   "newer": false,
-   "by": "DPCC",
-   "lat": 28.49857,
-   "lon": 77.26484,
-   "at": "2026-12-30T06:00:00+05:30",
-   "aqi": 240,
-   "main": "PM2.5"
-  },
-  {
-   "name": "IIT Delhi",
-   "newer": true,
-   "by": "IITM",
-   "lat": 28.54246,
-   "lon": 77.19165,
-   "at": "2026-12-30T06:00:00+05:30",
-   "aqi": 197,
-   "main": "PM2.5"
-  },
-  {
-   "name": "ITO",
-   "newer": false,
-   "by": "CPCB",
-   "lat": 28.62862,
-   "lon": 77.24106,
-   "at": "2026-12-30T06:00:00+05:30",
-   "aqi": 256,
-   "main": "PM2.5"
-  },
-  {
-   "name": "Jharoda Kalan",
-   "newer": true,
-   "by": "DPCC",
-   "lat": 28.64527,
-   "lon": 76.95637,
-   "at": "2026-12-30T06:00:00+05:30",
-   "aqi": 203,
-   "main": "PM2.5"
-  },
-  {
-   "name": "Chhawla",
-   "newer": true,
-   "by": "DPCC",
-   "lat": 28.55357,
-   "lon": 76.99384,
-   "at": "2026-12-30T06:00:00+05:30",
-   "aqi": 188,
-   "main": "PM10"
-  },
-  {
-   "name": "Nehru Nagar",
-   "newer": false,
-   "by": "DPCC",
-   "lat": 28.56789,
-   "lon": 77.25051,
-   "at": "2026-12-30T06:00:00+05:30",
-   "aqi": 279,
-   "main": "PM2.5"
-  },
-  {
-   "name": "Jahangirpuri",
-   "newer": false,
-   "by": "DPCC",
-   "lat": 28.73282,
-   "lon": 77.17063,
-   "at": "2026-12-30T06:00:00+05:30",
-   "aqi": 309,
-   "main": "PM2.5"
-  },
-  {
-   "name": "Vivek Vihar",
-   "newer": false,
-   "by": "DPCC",
-   "lat": 28.67234,
-   "lon": 77.31526,
-   "at": "2026-12-30T06:00:00+05:30",
-   "aqi": 268,
-   "main": "PM2.5"
-  },
-  {
-   "name": "Rohini",
-   "newer": false,
-   "by": "DPCC",
-   "lat": 28.73253,
-   "lon": 77.11992,
-   "at": "2026-12-30T06:00:00+05:30",
-   "aqi": 281,
-   "main": "PM2.5"
-  },
-  {
-   "name": "Okhla Phase-2",
-   "newer": false,
-   "by": "DPCC",
-   "lat": 28.53079,
-   "lon": 77.27125,
-   "at": "2026-12-30T06:00:00+05:30",
-   "aqi": 246,
-   "main": "PM2.5"
-  },
-  {
-   "name": "North Campus, DU",
-   "newer": false,
-   "by": "IITM",
-   "lat": 28.68992,
-   "lon": 77.21426,
-   "at": "2026-12-30T06:00:00+05:30",
-   "aqi": 222,
-   "main": "PM2.5"
-  },
-  {
-   "name": "Badarpur",
-   "newer": true,
-   "by": "DPCC",
-   "lat": 28.5133,
-   "lon": 77.32634,
-   "at": "2026-12-30T06:00:00+05:30",
-   "aqi": 109,
-   "main": "PM2.5"
-  },
-  {
-   "name": "Alipur",
-   "newer": false,
-   "by": "DPCC",
-   "lat": 28.81533,
-   "lon": 77.15301,
-   "at": "2026-12-30T06:00:00+05:30",
-   "aqi": 220,
-   "main": "PM2.5"
-  },
-  {
-   "name": "IMD Lodhi Road",
-   "newer": false,
-   "by": "IITM",
-   "lat": 28.59553,
-   "lon": 77.22575,
-   "at": "2026-12-30T06:00:00+05:30",
-   "aqi": 112,
-   "main": "PM10"
-  },
-  {
-   "name": "Burari Crossing",
-   "newer": false,
-   "by": "IITM",
-   "lat": 28.72565,
-   "lon": 77.20116,
-   "at": "2026-12-30T06:00:00+05:30",
-   "aqi": 197,
-   "main": "PM2.5"
-  },
-  {
-   "name": "Burari",
-   "newer": true,
-   "by": "DPCC",
-   "lat": 28.76967,
-   "lon": 77.20681,
-   "at": "2026-12-30T06:00:00+05:30",
-   "aqi": 147,
-   "main": "PM10"
-  },
-  {
-   "name": "Cantonment Area",
-   "newer": true,
-   "by": "DPCC",
-   "lat": 28.59417,
-   "lon": 77.1251,
-   "at": "2026-12-30T06:00:00+05:30",
-   "aqi": 155,
-   "main": "PM2.5"
-  },
-  {
-   "name": "Major Dhyan Chand National Stadium",
-   "newer": false,
-   "by": "DPCC",
-   "lat": 28.61128,
-   "lon": 77.23774,
-   "at": "2026-12-30T06:00:00+05:30",
-   "aqi": 223,
-   "main": "PM2.5"
-  },
-  {
-   "name": "IGI Airport (T3)",
-   "newer": false,
-   "by": "IITM",
-   "lat": 28.56278,
-   "lon": 77.11801,
-   "at": "2026-12-30T06:00:00+05:30",
-   "aqi": 105,
-   "main": "PM2.5"
-  },
-  {
-   "name": "Maidan Garhi",
-   "newer": true,
-   "by": "DPCC",
-   "lat": 28.47567,
-   "lon": 77.21354,
-   "at": "2026-12-30T06:00:00+05:30",
-   "aqi": 109,
-   "main": "PM2.5"
-  },
-  {
-   "name": "R K Puram",
-   "newer": false,
-   "by": "DPCC",
-   "lat": 28.56326,
-   "lon": 77.18694,
-   "at": "2026-12-30T06:00:00+05:30",
-   "aqi": 264,
-   "main": "PM2.5"
-  },
-  {
-   "name": "Vasundhara Enclave",
-   "newer": true,
-   "by": "DPCC",
-   "lat": 28.6037,
-   "lon": 77.32164,
-   "at": "2026-12-30T06:00:00+05:30",
-   "aqi": 184,
-   "main": "PM10"
-  },
-  {
-   "name": "Ghummanhera",
-   "newer": true,
-   "by": "DPCC",
-   "lat": 28.53476,
-   "lon": 76.91609,
-   "at": "2026-12-30T06:00:00+05:30",
-   "aqi": 162,
-   "main": "PM2.5"
-  },
-  {
-   "name": "Narela",
-   "newer": false,
-   "by": "DPCC",
-   "lat": 28.82284,
-   "lon": 77.10198,
-   "at": "2026-12-30T06:00:00+05:30",
-   "aqi": 268,
+   "at": "2026-12-30T07:00:00+05:30",
+   "aqi": 260,
    "main": "PM2.5"
   },
   {
@@ -460,8 +310,18 @@
    "by": "DPCC",
    "lat": 28.7762,
    "lon": 77.05107,
-   "at": "2026-12-30T06:00:00+05:30",
-   "aqi": 276,
+   "at": "2026-12-30T07:00:00+05:30",
+   "aqi": 278,
+   "main": "PM2.5"
+  },
+  {
+   "name": "Major Dhyan Chand National Stadium",
+   "newer": false,
+   "by": "DPCC",
+   "lat": 28.61128,
+   "lon": 77.23774,
+   "at": "2026-12-30T07:00:00+05:30",
+   "aqi": 228,
    "main": "PM2.5"
   },
   {
@@ -470,18 +330,28 @@
    "by": "CPCB",
    "lat": 28.68117,
    "lon": 77.30252,
-   "at": "2026-12-30T06:00:00+05:30",
-   "aqi": 91,
+   "at": "2026-12-30T07:00:00+05:30",
+   "aqi": 92,
    "main": "PM10"
   },
   {
-   "name": "Patparganj",
+   "name": "Nehru Nagar",
    "newer": false,
    "by": "DPCC",
-   "lat": 28.62376,
-   "lon": 77.28721,
-   "at": "2026-12-30T06:00:00+05:30",
-   "aqi": 246,
+   "lat": 28.56789,
+   "lon": 77.25051,
+   "at": "2026-12-30T07:00:00+05:30",
+   "aqi": 281,
+   "main": "PM2.5"
+  },
+  {
+   "name": "Jahangirpuri",
+   "newer": false,
+   "by": "DPCC",
+   "lat": 28.73282,
+   "lon": 77.17063,
+   "at": "2026-12-30T07:00:00+05:30",
+   "aqi": 313,
    "main": "PM2.5"
   },
   {
@@ -490,8 +360,18 @@
    "by": "DPCC",
    "lat": 28.58028,
    "lon": 77.23383,
-   "at": "2026-12-30T06:00:00+05:30",
-   "aqi": 265,
+   "at": "2026-12-30T07:00:00+05:30",
+   "aqi": 269,
+   "main": "PM2.5"
+  },
+  {
+   "name": "Vivek Vihar",
+   "newer": false,
+   "by": "DPCC",
+   "lat": 28.67234,
+   "lon": 77.31526,
+   "at": "2026-12-30T07:00:00+05:30",
+   "aqi": 271,
    "main": "PM2.5"
   },
   {
@@ -500,28 +380,78 @@
    "by": "DPCC",
    "lat": 28.73133,
    "lon": 77.04026,
-   "at": "2026-12-30T06:00:00+05:30",
+   "at": "2026-12-30T07:00:00+05:30",
    "aqi": 187,
    "main": "PM10"
   },
   {
-   "name": "Aya Nagar",
+   "name": "Rohini",
    "newer": false,
-   "by": "IITM",
-   "lat": 28.47069,
-   "lon": 77.10994,
-   "at": "2026-12-30T06:00:00+05:30",
-   "aqi": 190,
+   "by": "DPCC",
+   "lat": 28.73253,
+   "lon": 77.11992,
+   "at": "2026-12-30T07:00:00+05:30",
+   "aqi": 284,
    "main": "PM2.5"
   },
   {
-   "name": "CRRI Mathura Road",
+   "name": "Chhawla",
+   "newer": true,
+   "by": "DPCC",
+   "lat": 28.55357,
+   "lon": 76.99384,
+   "at": "2026-12-30T07:00:00+05:30",
+   "aqi": 191,
+   "main": "PM10"
+  },
+  {
+   "name": "Tikri Kalan",
+   "newer": true,
+   "by": "DPCC",
+   "lat": 28.67518,
+   "lon": 76.98051,
+   "at": "2026-12-30T07:00:00+05:30",
+   "aqi": 217,
+   "main": "PM2.5"
+  },
+  {
+   "name": "Lodhi Road",
    "newer": false,
    "by": "IITM",
-   "lat": 28.5512,
-   "lon": 77.27357,
-   "at": "2026-12-30T06:00:00+05:30",
-   "aqi": 194,
+   "lat": 28.58833,
+   "lon": 77.22167,
+   "at": "2026-12-30T07:00:00+05:30",
+   "aqi": 93,
+   "main": "PM2.5"
+  },
+  {
+   "name": "Shadipur",
+   "newer": false,
+   "by": "CPCB",
+   "lat": 28.65148,
+   "lon": 77.14731,
+   "at": "2026-12-30T07:00:00+05:30",
+   "aqi": 118,
+   "main": "PM10"
+  },
+  {
+   "name": "Pusa",
+   "newer": false,
+   "by": "DPCC",
+   "lat": 28.63682,
+   "lon": 77.1736,
+   "at": "2026-12-30T07:00:00+05:30",
+   "aqi": 281,
+   "main": "PM2.5"
+  },
+  {
+   "name": "Sirifort",
+   "newer": false,
+   "by": "CPCB",
+   "lat": 28.55042,
+   "lon": 77.21594,
+   "at": "2026-12-30T07:00:00+05:30",
+   "aqi": 276,
    "main": "PM2.5"
   },
   {
@@ -530,48 +460,68 @@
    "by": "IITM",
    "lat": 28.63611,
    "lon": 77.17333,
-   "at": "2026-12-30T06:00:00+05:30",
-   "aqi": 124,
+   "at": "2026-12-30T07:00:00+05:30",
+   "aqi": 125,
    "main": "PM2.5"
   },
   {
-   "name": "JNU",
-   "newer": true,
-   "by": "DPCC",
-   "lat": 28.54072,
-   "lon": 77.16854,
-   "at": "2026-12-30T06:00:00+05:30",
-   "aqi": 167,
+   "name": "IGI Airport (T3)",
+   "newer": false,
+   "by": "IITM",
+   "lat": 28.56278,
+   "lon": 77.11801,
+   "at": "2026-12-30T07:00:00+05:30",
+   "aqi": 106,
    "main": "PM2.5"
   },
   {
-   "name": "Ashok Vihar",
+   "name": "Narela",
    "newer": false,
    "by": "DPCC",
-   "lat": 28.69538,
-   "lon": 77.18166,
-   "at": "2026-12-30T06:00:00+05:30",
-   "aqi": 281,
+   "lat": 28.82284,
+   "lon": 77.10198,
+   "at": "2026-12-30T07:00:00+05:30",
+   "aqi": 270,
    "main": "PM2.5"
   },
   {
-   "name": "Sonia Vihar",
-   "newer": false,
-   "by": "DPCC",
-   "lat": 28.71051,
-   "lon": 77.24949,
-   "at": "2026-12-30T06:00:00+05:30",
-   "aqi": 274,
-   "main": "PM2.5"
-  },
-  {
-   "name": "Commonwealth Sports Complex",
+   "name": "NSUT Jaffarpur",
    "newer": true,
    "by": "DPCC",
-   "lat": 28.61583,
-   "lon": 77.27199,
-   "at": "2026-12-30T06:00:00+05:30",
-   "aqi": 161,
+   "lat": 28.594,
+   "lon": 76.90942,
+   "at": "2026-12-30T07:00:00+05:30",
+   "aqi": 149,
+   "main": "PM2.5"
+  },
+  {
+   "name": "North Campus, DU",
+   "newer": false,
+   "by": "IITM",
+   "lat": 28.68992,
+   "lon": 77.21426,
+   "at": "2026-12-30T07:00:00+05:30",
+   "aqi": 225,
+   "main": "PM2.5"
+  },
+  {
+   "name": "IMD Lodhi Road",
+   "newer": false,
+   "by": "IITM",
+   "lat": 28.59553,
+   "lon": 77.22575,
+   "at": "2026-12-30T07:00:00+05:30",
+   "aqi": 114,
+   "main": "PM10"
+  },
+  {
+   "name": "Burari Crossing",
+   "newer": false,
+   "by": "IITM",
+   "lat": 28.72565,
+   "lon": 77.20116,
+   "at": "2026-12-30T07:00:00+05:30",
+   "aqi": 200,
    "main": "PM2.5"
   },
   {
@@ -580,9 +530,49 @@
    "by": "IITM",
    "lat": 28.65676,
    "lon": 77.22723,
-   "at": "2026-12-30T06:00:00+05:30",
-   "aqi": 162,
+   "at": "2026-12-30T07:00:00+05:30",
+   "aqi": 163,
    "main": "PM10"
+  },
+  {
+   "name": "CRRI Mathura Road",
+   "newer": false,
+   "by": "IITM",
+   "lat": 28.5512,
+   "lon": 77.27357,
+   "at": "2026-12-30T07:00:00+05:30",
+   "aqi": 198,
+   "main": "PM2.5"
+  },
+  {
+   "name": "Patparganj",
+   "newer": false,
+   "by": "DPCC",
+   "lat": 28.62376,
+   "lon": 77.28721,
+   "at": "2026-12-30T07:00:00+05:30",
+   "aqi": 251,
+   "main": "PM2.5"
+  },
+  {
+   "name": "Ghummanhera",
+   "newer": true,
+   "by": "DPCC",
+   "lat": 28.53476,
+   "lon": 76.91609,
+   "at": "2026-12-30T07:00:00+05:30",
+   "aqi": 161,
+   "main": "PM2.5"
+  },
+  {
+   "name": "DTU",
+   "newer": false,
+   "by": "CPCB",
+   "lat": 28.75005,
+   "lon": 77.11126,
+   "at": "2026-12-30T07:00:00+05:30",
+   "aqi": 151,
+   "main": "PM2.5"
   },
   {
    "name": "Mandir Marg",
@@ -590,8 +580,18 @@
    "by": "DPCC",
    "lat": 28.63643,
    "lon": 77.20107,
-   "at": "2026-12-30T06:00:00+05:30",
-   "aqi": 261,
+   "at": "2026-12-30T07:00:00+05:30",
+   "aqi": 266,
+   "main": "PM2.5"
+  },
+  {
+   "name": "Anand Vihar",
+   "newer": false,
+   "by": "DPCC",
+   "lat": 28.64762,
+   "lon": 77.31581,
+   "at": "2026-12-30T07:00:00+05:30",
+   "aqi": 149,
    "main": "PM2.5"
   }
  ],
@@ -825,8 +825,18 @@
    "nNewer": 20,
    "severeOlder": 0,
    "severeNewer": 0
+  },
+  {
+   "at": "2026-12-30T07:00:00+05:30",
+   "all": 202.8,
+   "older": 223.4,
+   "newer": 162.8,
+   "nOlder": 39,
+   "nNewer": 20,
+   "severeOlder": 0,
+   "severeNewer": 0
   }
  ],
  "sources": [],
- "readAt": "2026-12-30T01:46:45.714Z"
+ "readAt": "2026-12-30T02:50:53.799Z"
 }
