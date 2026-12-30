@@ -2,6 +2,48 @@
  "source": "GDELT",
  "news": [
   {
+   "title": "Delhi air quality slips to poor at 213 amid cold wave, Jahangirpuri worst hit",
+   "outlet": "hindustantimes.com",
+   "link": "https://www.hindustantimes.com/india-news/delhis-air-quality-slips-to-poor-at-213-amid-cold-wave-jahangirpuri-worst-hit-101798646803067.html",
+   "at": "2026-12-30T17:00:00.000Z",
+   "tag": "other"
+  },
+  {
+   "title": "Rekha Gupta names waste, air pollution and youth as Delhi priorities for 2027",
+   "outlet": "nyoooz.com",
+   "link": "https://www.nyoooz.com/delhi/rekha-gupta-names-waste-air-pollution-and-youth-as-delhi-2026-12-30",
+   "at": "2026-12-30T15:15:00.000Z",
+   "tag": "other"
+  },
+  {
+   "title": "Delhi govt to focus on waste management, air pollution and youth in 2027: Rekha Gupta",
+   "outlet": "hindustantimes.com",
+   "link": "https://www.hindustantimes.com/cities/delhi-news/delhi-govt-to-focus-on-waste-management-air-pollution-and-youth-in-2027-rekha-gupta-101798616576827.html",
+   "at": "2026-12-30T08:00:00.000Z",
+   "tag": "other"
+  },
+  {
+   "title": "What is cloud seeding? How Delhi is trying to create artificial rain to fight air pollution",
+   "outlet": "educationtimes.com",
+   "link": "https://www.educationtimes.com/news/what-is-cloud-seeding-how-delhi-is-trying-to-create-artificial-rain-to-fight-air-pollution/articleshow/137157302.cms",
+   "at": "2026-12-30T04:45:00.000Z",
+   "tag": "other"
+  },
+  {
+   "title": "Delhi shivers at 7C as winter tightens grip; air quality poor with AQI 203",
+   "outlet": "bignewsnetwork.com",
+   "link": "http://www.bignewsnetwork.com/news/279532773/delhi-shivers-at-7c-as-winter-tightens-grip-air-quality-poor-with-aqi-203",
+   "at": "2026-12-30T04:00:00.000Z",
+   "tag": "other"
+  },
+  {
+   "title": "Dense fog, chilly winds grip Delhi-NCR as temperature set to dip further; AQI shows improvement",
+   "outlet": "prokerala.com",
+   "link": "https://www.prokerala.com/news/articles/a1855142.html",
+   "at": "2026-12-30T04:00:00.000Z",
+   "tag": "better"
+  },
+  {
    "title": "Cloud-seeding claims spark row over Air Quality Index dip, rain in New Delhi",
    "outlet": "navhindtimes.in",
    "link": "https://navhindtimes.in/national-news/cloud-seeding-claims-spark-row-over-air-quality-index-dip-rain-in-new-delhi/",
@@ -128,5 +170,5 @@
    "tag": "worse"
   }
  ],
- "readAt": "2026-12-30T03:49:54.535Z"
+ "readAt": "2026-12-30T18:09:26.990Z"
 }
