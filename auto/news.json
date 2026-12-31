@@ -2,6 +2,27 @@
  "source": "GDELT",
  "news": [
   {
+   "title": "Delhi shivers at 8. 8C, AQI stands at 309 on last day of year",
+   "outlet": "calcuttanews.net",
+   "link": "http://www.calcuttanews.net/news/279534845/delhi-shivers-at-88c-aqi-stands-at-309-on-last-day-of-year",
+   "at": "2026-12-31T04:00:00.000Z",
+   "tag": "other"
+  },
+  {
+   "title": "Delhi shivers as season first cold wave grips capital amid poor air quality | Rediff-TV",
+   "outlet": "tv.rediff.com",
+   "link": "https://tv.rediff.com/news/delhi-shivers-as-seasons-first-cold-wave-grips-capital-amid-poor-air-quality/420896",
+   "at": "2026-12-30T21:15:00.000Z",
+   "tag": "other"
+  },
+  {
+   "title": "Delhi shivers as cold wave grips capital amid poor air quality",
+   "outlet": "rediff.com",
+   "link": "https://www.rediff.com/news/report/delhi-shivers-as-cold-wave-grips-capital-amid-poor-air-quality/20261231.htm",
+   "at": "2026-12-30T19:45:00.000Z",
+   "tag": "other"
+  },
+  {
    "title": "Delhi air quality slips to poor at 213 amid cold wave, Jahangirpuri worst hit",
    "outlet": "hindustantimes.com",
    "link": "https://www.hindustantimes.com/india-news/delhis-air-quality-slips-to-poor-at-213-amid-cold-wave-jahangirpuri-worst-hit-101798646803067.html",
@@ -30,18 +51,18 @@
    "tag": "other"
   },
   {
-   "title": "Delhi shivers at 7C as winter tightens grip; air quality poor with AQI 203",
-   "outlet": "bignewsnetwork.com",
-   "link": "http://www.bignewsnetwork.com/news/279532773/delhi-shivers-at-7c-as-winter-tightens-grip-air-quality-poor-with-aqi-203",
-   "at": "2026-12-30T04:00:00.000Z",
-   "tag": "other"
-  },
-  {
    "title": "Dense fog, chilly winds grip Delhi-NCR as temperature set to dip further; AQI shows improvement",
    "outlet": "prokerala.com",
    "link": "https://www.prokerala.com/news/articles/a1855142.html",
    "at": "2026-12-30T04:00:00.000Z",
    "tag": "better"
+  },
+  {
+   "title": "Delhi shivers at 7C as winter tightens grip; air quality poor with AQI 203",
+   "outlet": "bignewsnetwork.com",
+   "link": "http://www.bignewsnetwork.com/news/279532773/delhi-shivers-at-7c-as-winter-tightens-grip-air-quality-poor-with-aqi-203",
+   "at": "2026-12-30T04:00:00.000Z",
+   "tag": "other"
   },
   {
    "title": "Cloud-seeding claims spark row over Air Quality Index dip, rain in New Delhi",
@@ -170,5 +191,5 @@
    "tag": "worse"
   }
  ],
- "readAt": "2026-12-30T18:09:26.990Z"
+ "readAt": "2026-12-31T04:23:47.888Z"
 }
