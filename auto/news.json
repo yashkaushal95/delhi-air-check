@@ -2,6 +2,13 @@
  "source": "GDELT",
  "news": [
   {
+   "title": "Delhi Weather: Temperature Drops To 4. 9°C On Last Day Of 2026, AQI Remains Poor",
+   "outlet": "oneindia.com",
+   "link": "https://www.oneindia.com/new-delhi/delhi-weather-temperature-drops-to-4-9-c-on-last-day-of-2026-aqi-remains-poor-8304753.html",
+   "at": "2026-12-31T09:15:00.000Z",
+   "tag": "better"
+  },
+  {
    "title": "Delhi shivers at 8. 8C, AQI stands at 309 on last day of year",
    "outlet": "calcuttanews.net",
    "link": "http://www.calcuttanews.net/news/279534845/delhi-shivers-at-88c-aqi-stands-at-309-on-last-day-of-year",
@@ -51,18 +58,18 @@
    "tag": "other"
   },
   {
-   "title": "Dense fog, chilly winds grip Delhi-NCR as temperature set to dip further; AQI shows improvement",
-   "outlet": "prokerala.com",
-   "link": "https://www.prokerala.com/news/articles/a1855142.html",
-   "at": "2026-12-30T04:00:00.000Z",
-   "tag": "better"
-  },
-  {
    "title": "Delhi shivers at 7C as winter tightens grip; air quality poor with AQI 203",
    "outlet": "bignewsnetwork.com",
    "link": "http://www.bignewsnetwork.com/news/279532773/delhi-shivers-at-7c-as-winter-tightens-grip-air-quality-poor-with-aqi-203",
    "at": "2026-12-30T04:00:00.000Z",
    "tag": "other"
+  },
+  {
+   "title": "Dense fog, chilly winds grip Delhi-NCR as temperature set to dip further; AQI shows improvement",
+   "outlet": "prokerala.com",
+   "link": "https://www.prokerala.com/news/articles/a1855142.html",
+   "at": "2026-12-30T04:00:00.000Z",
+   "tag": "better"
   },
   {
    "title": "Cloud-seeding claims spark row over Air Quality Index dip, rain in New Delhi",
@@ -191,5 +198,5 @@
    "tag": "worse"
   }
  ],
- "readAt": "2026-12-31T04:23:47.888Z"
+ "readAt": "2026-12-31T10:35:43.432Z"
 }
