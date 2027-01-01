@@ -2,6 +2,13 @@
  "source": "GDELT",
  "news": [
   {
+   "title": "CAQM flags 71 violations in 15 days across NCR",
+   "outlet": "tribuneindia.com",
+   "link": "https://www.tribuneindia.com/news/delhi/caqm-flags-71-violations-in-15-days-across-ncr/",
+   "at": "2027-01-01T06:30:00.000Z",
+   "tag": "other"
+  },
+  {
    "title": "Delhi Weather: Temperature Drops To 4. 9°C On Last Day Of 2026, AQI Remains Poor",
    "outlet": "oneindia.com",
    "link": "https://www.oneindia.com/new-delhi/delhi-weather-temperature-drops-to-4-9-c-on-last-day-of-2026-aqi-remains-poor-8304753.html",
@@ -58,18 +65,18 @@
    "tag": "other"
   },
   {
-   "title": "Delhi shivers at 7C as winter tightens grip; air quality poor with AQI 203",
-   "outlet": "bignewsnetwork.com",
-   "link": "http://www.bignewsnetwork.com/news/279532773/delhi-shivers-at-7c-as-winter-tightens-grip-air-quality-poor-with-aqi-203",
-   "at": "2026-12-30T04:00:00.000Z",
-   "tag": "other"
-  },
-  {
    "title": "Dense fog, chilly winds grip Delhi-NCR as temperature set to dip further; AQI shows improvement",
    "outlet": "prokerala.com",
    "link": "https://www.prokerala.com/news/articles/a1855142.html",
    "at": "2026-12-30T04:00:00.000Z",
    "tag": "better"
+  },
+  {
+   "title": "Delhi shivers at 7C as winter tightens grip; air quality poor with AQI 203",
+   "outlet": "bignewsnetwork.com",
+   "link": "http://www.bignewsnetwork.com/news/279532773/delhi-shivers-at-7c-as-winter-tightens-grip-air-quality-poor-with-aqi-203",
+   "at": "2026-12-30T04:00:00.000Z",
+   "tag": "other"
   },
   {
    "title": "Cloud-seeding claims spark row over Air Quality Index dip, rain in New Delhi",
@@ -198,5 +205,5 @@
    "tag": "worse"
   }
  ],
- "readAt": "2027-01-01T00:45:06.198Z"
+ "readAt": "2027-01-01T06:51:37.559Z"
 }
