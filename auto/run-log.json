@@ -6,8 +6,8 @@
    "agency": "Central Pollution Control Board (CPCB)",
    "page": "https://cpcb.gov.in/",
    "file": "official.json",
-   "lastTry": "2027-01-01T15:59:26.793Z",
-   "lastGood": "2027-01-01T15:59:26.793Z",
+   "lastTry": "2027-01-01T16:58:27.436Z",
+   "lastGood": "2027-01-01T16:58:27.436Z",
    "ok": true,
    "read": 0,
    "notes": [],
@@ -19,8 +19,8 @@
    "agency": "Indian Institute of Tropical Meteorology (IITM), Ministry of Earth Sciences",
    "page": "https://ews.tropmet.res.in/",
    "file": "stations.json",
-   "lastTry": "2027-01-01T15:59:26.793Z",
-   "lastGood": "2027-01-01T15:59:26.793Z",
+   "lastTry": "2027-01-01T16:58:27.436Z",
+   "lastGood": "2027-01-01T16:58:27.436Z",
    "ok": true,
    "read": 58,
    "notes": [],
@@ -32,8 +32,8 @@
    "agency": "Commission for Air Quality Management (CAQM)",
    "page": "https://caqm.nic.in/landingpage/pages/grap/grap-orders",
    "file": "orders.json",
-   "lastTry": "2027-01-01T14:57:14.256Z",
-   "lastGood": "2027-01-01T14:57:14.256Z",
+   "lastTry": "2027-01-01T16:58:27.436Z",
+   "lastGood": "2027-01-01T16:58:27.436Z",
    "ok": true,
    "read": 10,
    "notes": [],
@@ -45,8 +45,8 @@
    "agency": "Open-Meteo, with the CAMS model for PM2.5",
    "page": "https://open-meteo.com/",
    "file": "weather.json",
-   "lastTry": "2027-01-01T15:59:26.793Z",
-   "lastGood": "2027-01-01T15:59:26.793Z",
+   "lastTry": "2027-01-01T16:58:27.436Z",
+   "lastGood": "2027-01-01T16:58:27.436Z",
    "ok": true,
    "read": 92,
    "notes": [],
@@ -58,14 +58,14 @@
    "agency": "GDELT, an open index of world news",
    "page": "https://www.gdeltproject.org/",
    "file": "news.json",
-   "lastTry": "2027-01-01T14:57:14.256Z",
+   "lastTry": "2027-01-01T16:58:27.436Z",
    "lastGood": "2027-01-01T12:56:15.131Z",
    "ok": false,
    "read": 0,
    "notes": [
     "UND_ERR_CONNECT_TIMEOUT"
    ],
-   "failures": 1
+   "failures": 2
   },
   "iitm-forecast": {
    "id": "iitm-forecast",
@@ -73,8 +73,8 @@
    "agency": "Indian Institute of Tropical Meteorology (IITM), Ministry of Earth Sciences",
    "page": "https://ews.tropmet.res.in/10_days_forecast.php",
    "file": "forecast.json",
-   "lastTry": "2027-01-01T15:59:26.793Z",
-   "lastGood": "2027-01-01T15:59:26.793Z",
+   "lastTry": "2027-01-01T16:58:27.436Z",
+   "lastGood": "2027-01-01T16:58:27.436Z",
    "ok": true,
    "read": 241,
    "notes": [],
@@ -99,8 +99,8 @@
    "agency": "Indian Institute of Tropical Meteorology (IITM), Ministry of Earth Sciences",
    "page": "https://ews.tropmet.res.in/dss/index.php",
    "file": "shares.json",
-   "lastTry": "2027-01-01T15:59:26.793Z",
-   "lastGood": "2027-01-01T15:59:26.793Z",
+   "lastTry": "2027-01-01T16:58:27.436Z",
+   "lastGood": "2027-01-01T16:58:27.436Z",
    "ok": true,
    "read": 4,
    "notes": [],
@@ -112,8 +112,8 @@
    "agency": "Open-Meteo, with the CAMS model for PM2.5; fires from NASA FIRMS",
    "page": "https://open-meteo.com/",
    "file": "airshed.json",
-   "lastTry": "2027-01-01T15:59:26.793Z",
-   "lastGood": "2027-01-01T15:59:26.793Z",
+   "lastTry": "2027-01-01T16:58:27.436Z",
+   "lastGood": "2027-01-01T16:58:27.436Z",
    "ok": true,
    "read": 48,
    "notes": [],
@@ -125,8 +125,8 @@
    "agency": "US Department of State and US Environmental Protection Agency (AirNow)",
    "page": "https://www.airnow.gov/international/us-embassies-and-consulates/",
    "file": "embassy.json",
-   "lastTry": "2027-01-01T15:59:26.793Z",
-   "lastGood": "2027-01-01T15:59:26.793Z",
+   "lastTry": "2027-01-01T16:58:27.436Z",
+   "lastGood": "2027-01-01T16:58:27.436Z",
    "ok": true,
    "read": 1,
    "notes": [],
@@ -153,8 +153,8 @@
    "agency": "Central Pollution Control Board (CPCB)",
    "page": "https://www.data.gov.in/resource/real-time-air-quality-index-various-locations",
    "file": "open-stations.json",
-   "lastTry": "2027-01-01T15:59:26.793Z",
-   "lastGood": "2027-01-01T15:59:26.793Z",
+   "lastTry": "2027-01-01T16:58:27.436Z",
+   "lastGood": "2027-01-01T16:58:27.436Z",
    "ok": true,
    "read": 58,
    "notes": [],
@@ -162,6 +162,13 @@
   }
  },
  "runs": [
+  {
+   "at": "2027-01-01T16:58:27.436Z",
+   "ok": 9,
+   "failed": [
+    "news"
+   ]
+  },
   {
    "at": "2027-01-01T15:59:26.793Z",
    "ok": 8,
@@ -500,11 +507,6 @@
   {
    "at": "2026-12-30T04:50:55.410Z",
    "ok": 8,
-   "failed": []
-  },
-  {
-   "at": "2026-12-30T03:49:54.535Z",
-   "ok": 10,
    "failed": []
   }
  ]
