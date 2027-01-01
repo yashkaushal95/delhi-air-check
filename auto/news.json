@@ -58,18 +58,18 @@
    "tag": "other"
   },
   {
-   "title": "Dense fog, chilly winds grip Delhi-NCR as temperature set to dip further; AQI shows improvement",
-   "outlet": "prokerala.com",
-   "link": "https://www.prokerala.com/news/articles/a1855142.html",
-   "at": "2026-12-30T04:00:00.000Z",
-   "tag": "better"
-  },
-  {
    "title": "Delhi shivers at 7C as winter tightens grip; air quality poor with AQI 203",
    "outlet": "bignewsnetwork.com",
    "link": "http://www.bignewsnetwork.com/news/279532773/delhi-shivers-at-7c-as-winter-tightens-grip-air-quality-poor-with-aqi-203",
    "at": "2026-12-30T04:00:00.000Z",
    "tag": "other"
+  },
+  {
+   "title": "Dense fog, chilly winds grip Delhi-NCR as temperature set to dip further; AQI shows improvement",
+   "outlet": "prokerala.com",
+   "link": "https://www.prokerala.com/news/articles/a1855142.html",
+   "at": "2026-12-30T04:00:00.000Z",
+   "tag": "better"
   },
   {
    "title": "Cloud-seeding claims spark row over Air Quality Index dip, rain in New Delhi",
@@ -198,5 +198,5 @@
    "tag": "worse"
   }
  ],
- "readAt": "2026-12-31T22:45:35.388Z"
+ "readAt": "2027-01-01T00:45:06.198Z"
 }
