@@ -2,6 +2,13 @@
  "source": "GDELT",
  "news": [
   {
+   "title": "Dense fog, cold wave grip Delhi-NCR as AQI Hits Poor at 260; IMD forecasts rain, heavy snowfall across North India",
+   "outlet": "indiagazette.com",
+   "link": "http://www.indiagazette.com/news/279538424/dense-fog-cold-wave-grip-delhi-ncr-as-aqi-hits-poor-at-260-imd-forecasts-rain-heavy-snowfall-across-north-india",
+   "at": "2027-01-02T07:30:00.000Z",
+   "tag": "worse"
+  },
+  {
    "title": "Delhi air quality deteriorates further; forecast says pollution levels could worsen",
    "outlet": "hindustantimes.com",
    "link": "https://www.hindustantimes.com/cities/delhi-news/delhis-air-quality-deteriorates-further-forecast-says-pollution-levels-could-worsen-101798807420706.html",
@@ -72,18 +79,18 @@
    "tag": "other"
   },
   {
-   "title": "Dense fog, chilly winds grip Delhi-NCR as temperature set to dip further; AQI shows improvement",
-   "outlet": "prokerala.com",
-   "link": "https://www.prokerala.com/news/articles/a1855142.html",
-   "at": "2026-12-30T04:00:00.000Z",
-   "tag": "better"
-  },
-  {
    "title": "Delhi shivers at 7C as winter tightens grip; air quality poor with AQI 203",
    "outlet": "bignewsnetwork.com",
    "link": "http://www.bignewsnetwork.com/news/279532773/delhi-shivers-at-7c-as-winter-tightens-grip-air-quality-poor-with-aqi-203",
    "at": "2026-12-30T04:00:00.000Z",
    "tag": "other"
+  },
+  {
+   "title": "Dense fog, chilly winds grip Delhi-NCR as temperature set to dip further; AQI shows improvement",
+   "outlet": "prokerala.com",
+   "link": "https://www.prokerala.com/news/articles/a1855142.html",
+   "at": "2026-12-30T04:00:00.000Z",
+   "tag": "better"
   },
   {
    "title": "Cloud-seeding claims spark row over Air Quality Index dip, rain in New Delhi",
@@ -150,8 +157,8 @@
   },
   {
    "title": "Delhi cloud-seeding operation deploys 22 flares; report says decline in AQI at 5 monitored stations",
-   "outlet": "cambodiantimes.com",
-   "link": "http://www.cambodiantimes.com/news/279530324/delhi-cloud-seeding-operation-deploys-22-flares-report-says-decline-in-aqi-at-5-monitored-stations",
+   "outlet": "bignewsnetwork.com",
+   "link": "http://www.bignewsnetwork.com/news/279530324/delhi-cloud-seeding-operation-deploys-22-flares-report-says-decline-in-aqi-at-5-monitored-stations",
    "at": "2026-12-28T19:15:00.000Z",
    "tag": "measure"
   },
@@ -212,5 +219,5 @@
    "tag": "worse"
   }
  ],
- "readAt": "2027-01-02T07:13:39.389Z"
+ "readAt": "2027-01-02T09:12:39.186Z"
 }
